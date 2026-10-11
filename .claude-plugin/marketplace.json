@@ -1,0 +1,13 @@
+{
+  "name": "blog-skills",
+  "owner": {
+    "name": "block2busted"
+  },
+  "description": "Скиллы Claude для Инстаграм-блога на русском",
+  "plugins": [
+    {
+      "name": "blog",
+      "source": "./"
+    }
+  ]
+}
