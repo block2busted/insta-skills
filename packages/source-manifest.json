@@ -1,0 +1,442 @@
+{
+  "repository": "block2busted/insta-skills",
+  "source_commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+  "source_files": {
+    ".claude-plugin/plugin.json": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "14679cc1e93d143684f779039f85a0d8964606a6cc323bd848b616a982086ae8"
+    },
+    "DEPENDENCIES.json": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "cce6f0a3fc4e199922415cf0648f1a945ba8de9a73bcb83d395d89aba7836e78"
+    },
+    "LICENSE": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c"
+    },
+    "PROMPTS.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "9dce736ab8af9889278bd8b9ce1141569ad98434f49af64cdc7babdf80f97bc4"
+    },
+    "README.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "91612c2c5befe5e12ad957b4a7ad5bda97dc0e0b8b3de1b0b90058b0e60be1e5"
+    },
+    "START_HERE.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "de06669b5d02658c7373bc97dcccadb4df10319096b1c660b58a14702c0f8c4e"
+    },
+    "docs/chatgpt-compatibility.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "eece0b9137b3aff2d32d944f06ecf3d21398bb4784ed4447697bd18d860201d0"
+    },
+    "docs/chatgpt-install.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "b4582c779d89de67300472b32f0b0826d3640733b91ee455798cfeb669458de5"
+    },
+    "docs/plugin-updates.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "d57847597530d79bf1eeec0a45a9707d9552f36a236e4db6753a4ff8ee4f5102"
+    },
+    "examples/caption_human.txt": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "3698be5309bea8a8ed253a138cce197eee84f395897e437ddb37fe02c6287109"
+    },
+    "examples/caption_slop.txt": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "2f98e0accc05faef84e47053abcfdff6049c23fa8d78eff0d22fc3a504fe4471"
+    },
+    "examples/captured.tsv": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "6696a002c109d4e842adba239d44ec1eaf42eb13eef47873574ae7da6a3c13f1"
+    },
+    "examples/hooks.txt": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "33b187f9a6f0a9a91c25902c1584364a7642b8b3ecdc69e9b78c06eb9d2c827c"
+    },
+    "examples/script.txt": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "14887ef97ee8b24a046ca849f5016d3da4e9be488cf890e0dfc5d5fec37e0060"
+    },
+    "install.sh": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "e938dc260c8f510c3ea18bbfbb05f269f97a930a0c9737957db8cee08c5ed248"
+    },
+    "plugin.json": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "73b8a393ffc841520d8783bd2d731fa4480aab6c1337a2d0623585d57c966e07"
+    },
+    "skills/ig-audit/SKILL.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "67dbe4bf290b2da6c45b60892a9047bae06a798625a7bb68c16351c52bf5476e"
+    },
+    "skills/ig-caption/SKILL.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "91af303dbb8a9534ee87f547e723d41f4af88096f096b7cd950206625f7bf075"
+    },
+    "skills/ig-caption/caption.py": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "033f61bbeff04bb2309171f0239e8e0f988765f56c7879febf2e1b9231b0ac30"
+    },
+    "skills/ig-carousel/SKILL.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "8ce03bb101f215d745e27de323e463daac8700d868f4d9f04bf1757a860f288b"
+    },
+    "skills/ig-comment/SKILL.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "52ebebda1c85d3da122de47cef85fa860541d7a60192da88a91953f369cd76f3"
+    },
+    "skills/ig-dm/SKILL.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "e6ff0236345def1ec493885351137eabb99aee6470715885e4243d506a15eaae"
+    },
+    "skills/ig-edit/SKILL.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "d12cc8cfbed395e3522d9e9833cf89c953ed01ce0119da354f7593e8a5df73db"
+    },
+    "skills/ig-edit/reel_edit.py": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "2a73e8918553e867b135c01f8c832a273771790ee25a583691f39fdcca8bc2e1"
+    },
+    "skills/ig-edit/setup_mac.sh": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "aaf8baca77161bb77e3340087175393dcf0fa877977d81c0afa73b5f73ac7fe0"
+    },
+    "skills/ig-human/SKILL.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "3914c828779439f8bc08ff16f2126083e0cd50f582c2f824cd8175f4d20e2ee4"
+    },
+    "skills/ig-human/detect.py": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "2cb43b07a64ceb8058076e23743848244475ae5ee3cd15290b8f24f0b3fd11f4"
+    },
+    "skills/ig-human/humanize.py": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "4ffe5edd59144d40eb8f219945d845be6368bdb56de184141b58627fba953d52"
+    },
+    "skills/ig-human/slop.json": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "e26bc87290cdea822cce18f909267342ff7a6f64e53592ae15c1bee3066ee315"
+    },
+    "skills/ig-plan/SKILL.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "05b7821402f962a715d682cb5ce9efeb349d9d386e6f3837df0b34b5a57e0cf9"
+    },
+    "skills/ig-profile/SKILL.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "4c818469852c1036bf0059362f11151963ebde13c4e26c02515a46e7025331c7"
+    },
+    "skills/ig-profile/rubric.json": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "cb6a8acab35027ed57ab53ac4dac6db8747e2a2f69df208f696ca8ce20210a19"
+    },
+    "skills/ig-reel/SKILL.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "b96b88fd6eddad805c4d3181951f2eb57bc1df89fef980c16855d4a4d5b8df0e"
+    },
+    "skills/ig-reel/beats.py": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "3b6daa890063b68da704f83e3c7574e48681801088265f9ca9d4a63c2f687906"
+    },
+    "skills/ig-reel/hooks.json": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "a7a58027467086c1f272ada67ba712a2601fb550c93c23ea73cdc399d4270e06"
+    },
+    "skills/ig-reel/hookscore.py": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "b5e422c99d9b81bed162c2c84e188f5cf56a2df3568c02ef97ecb007882ee140"
+    },
+    "skills/ig-reply/SKILL.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "9cc92c52a4e5050ff14993a4defd6a38a3ff5fc7d0744f201d7ba93f3a1eed94"
+    },
+    "skills/ig-repurpose/SKILL.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "79acefb09e760cc2af285d8d9175fce44eb87e17f391c348502ceaa0ebd807d8"
+    },
+    "skills/ig-story/SKILL.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "f8aeadd42543f8df81a90b532e111bd32efc4532ba16b141ce96ed4d448fe3b4"
+    },
+    "skills/ig-vault/SKILL.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "c3d51b8d1bbea2f95b7c0b73b42c64190fd16281e93408f908d882411e6bf8b6"
+    },
+    "skills/ig-vault/templates/_ig-vault.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "9bd1a898ffcff9964a224a2ed77f965d960adffa9830d03dbbab67dd534d4d2e"
+    },
+    "skills/ig-vault/templates/Ролики (Dataview).md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "2751b47bf65a8cd446a04a7f3e53b31f42d0da8d68332c9ffe6302599b550323"
+    },
+    "skills/ig-vault/vault_note.py": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "1e2673f27b0c0d8b3f5bf6be893b2a7428f8ffe4ea32113d300254b01e5c4f18"
+    },
+    "skills/ig-viral/SKILL.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "88875edb94956e75add54888553a1094322e73ed38dd8004cbcb209e4b5a3597"
+    },
+    "skills/ig-viral/hooks.json": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "a7a58027467086c1f272ada67ba712a2601fb550c93c23ea73cdc399d4270e06"
+    },
+    "skills/ig-viral/hookscore.py": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "b5e422c99d9b81bed162c2c84e188f5cf56a2df3568c02ef97ecb007882ee140"
+    },
+    "skills/ig-viral/swipe.py": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "a1d820b34273c1ab7a122f3c35e324043a3f05be7c2fb92b07116858c7ee5e73"
+    },
+    "templates/CLAUDE.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "42dfa5220af07872fec846742d7a0f4196a3e8dc0313f7093f36a9dba70aad3e"
+    },
+    "templates/voice.md": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "a6fd5d3cea948a18fb044a91ebdef5a31986c1865ef78a93f9ed1b4cd293ae76"
+    },
+    "tests/make_edit_fixture.py": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "598368871074c7c0b54eedb864ec2e3107e7459cab7f1d90854fd3ea6f548c49"
+    },
+    "tests/run_tests.py": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "49535d9fab482ec1863691c84b22c3ca97c6780b71676dd0079c4d87c79afc8f"
+    },
+    "tests/test_edit.py": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "f0575429e94a352fb07138bd022cb400e7db2076c1c0305a7913582d942dbf72"
+    },
+    "tests/test_vault.py": {
+      "kind": "git",
+      "commit": "b8e9a5cdf78ec449b68d681ccc28521e547e437a",
+      "sha256": "c982fc4b0fe5f06acda357d5f981de928108fb91fcfa5b68362909af3ec08f01"
+    }
+  },
+  "package_files": {
+    ".claude-plugin/plugin.json": "14679cc1e93d143684f779039f85a0d8964606a6cc323bd848b616a982086ae8",
+    "DEPENDENCIES.json": "cce6f0a3fc4e199922415cf0648f1a945ba8de9a73bcb83d395d89aba7836e78",
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "PROMPTS.md": "9dce736ab8af9889278bd8b9ce1141569ad98434f49af64cdc7babdf80f97bc4",
+    "README.md": "91612c2c5befe5e12ad957b4a7ad5bda97dc0e0b8b3de1b0b90058b0e60be1e5",
+    "START_HERE.md": "de06669b5d02658c7373bc97dcccadb4df10319096b1c660b58a14702c0f8c4e",
+    "docs/chatgpt-compatibility.md": "eece0b9137b3aff2d32d944f06ecf3d21398bb4784ed4447697bd18d860201d0",
+    "docs/chatgpt-install.md": "b4582c779d89de67300472b32f0b0826d3640733b91ee455798cfeb669458de5",
+    "docs/plugin-updates.md": "d57847597530d79bf1eeec0a45a9707d9552f36a236e4db6753a4ff8ee4f5102",
+    "examples/caption_human.txt": "3698be5309bea8a8ed253a138cce197eee84f395897e437ddb37fe02c6287109",
+    "examples/caption_slop.txt": "2f98e0accc05faef84e47053abcfdff6049c23fa8d78eff0d22fc3a504fe4471",
+    "examples/captured.tsv": "6696a002c109d4e842adba239d44ec1eaf42eb13eef47873574ae7da6a3c13f1",
+    "examples/hooks.txt": "33b187f9a6f0a9a91c25902c1584364a7642b8b3ecdc69e9b78c06eb9d2c827c",
+    "examples/script.txt": "14887ef97ee8b24a046ca849f5016d3da4e9be488cf890e0dfc5d5fec37e0060",
+    "install.sh": "e938dc260c8f510c3ea18bbfbb05f269f97a930a0c9737957db8cee08c5ed248",
+    "plugin.json": "73b8a393ffc841520d8783bd2d731fa4480aab6c1337a2d0623585d57c966e07",
+    "skills/ig-audit/SKILL.md": "67dbe4bf290b2da6c45b60892a9047bae06a798625a7bb68c16351c52bf5476e",
+    "skills/ig-caption/SKILL.md": "91af303dbb8a9534ee87f547e723d41f4af88096f096b7cd950206625f7bf075",
+    "skills/ig-caption/caption.py": "033f61bbeff04bb2309171f0239e8e0f988765f56c7879febf2e1b9231b0ac30",
+    "skills/ig-carousel/SKILL.md": "8ce03bb101f215d745e27de323e463daac8700d868f4d9f04bf1757a860f288b",
+    "skills/ig-comment/SKILL.md": "52ebebda1c85d3da122de47cef85fa860541d7a60192da88a91953f369cd76f3",
+    "skills/ig-dm/SKILL.md": "e6ff0236345def1ec493885351137eabb99aee6470715885e4243d506a15eaae",
+    "skills/ig-edit/SKILL.md": "d12cc8cfbed395e3522d9e9833cf89c953ed01ce0119da354f7593e8a5df73db",
+    "skills/ig-edit/reel_edit.py": "2a73e8918553e867b135c01f8c832a273771790ee25a583691f39fdcca8bc2e1",
+    "skills/ig-edit/setup_mac.sh": "aaf8baca77161bb77e3340087175393dcf0fa877977d81c0afa73b5f73ac7fe0",
+    "skills/ig-human/SKILL.md": "3914c828779439f8bc08ff16f2126083e0cd50f582c2f824cd8175f4d20e2ee4",
+    "skills/ig-human/detect.py": "2cb43b07a64ceb8058076e23743848244475ae5ee3cd15290b8f24f0b3fd11f4",
+    "skills/ig-human/humanize.py": "4ffe5edd59144d40eb8f219945d845be6368bdb56de184141b58627fba953d52",
+    "skills/ig-human/slop.json": "e26bc87290cdea822cce18f909267342ff7a6f64e53592ae15c1bee3066ee315",
+    "skills/ig-plan/SKILL.md": "05b7821402f962a715d682cb5ce9efeb349d9d386e6f3837df0b34b5a57e0cf9",
+    "skills/ig-profile/SKILL.md": "4c818469852c1036bf0059362f11151963ebde13c4e26c02515a46e7025331c7",
+    "skills/ig-profile/rubric.json": "cb6a8acab35027ed57ab53ac4dac6db8747e2a2f69df208f696ca8ce20210a19",
+    "skills/ig-reel/SKILL.md": "b96b88fd6eddad805c4d3181951f2eb57bc1df89fef980c16855d4a4d5b8df0e",
+    "skills/ig-reel/beats.py": "3b6daa890063b68da704f83e3c7574e48681801088265f9ca9d4a63c2f687906",
+    "skills/ig-reel/hooks.json": "a7a58027467086c1f272ada67ba712a2601fb550c93c23ea73cdc399d4270e06",
+    "skills/ig-reel/hookscore.py": "b5e422c99d9b81bed162c2c84e188f5cf56a2df3568c02ef97ecb007882ee140",
+    "skills/ig-reply/SKILL.md": "9cc92c52a4e5050ff14993a4defd6a38a3ff5fc7d0744f201d7ba93f3a1eed94",
+    "skills/ig-repurpose/SKILL.md": "79acefb09e760cc2af285d8d9175fce44eb87e17f391c348502ceaa0ebd807d8",
+    "skills/ig-story/SKILL.md": "f8aeadd42543f8df81a90b532e111bd32efc4532ba16b141ce96ed4d448fe3b4",
+    "skills/ig-vault/SKILL.md": "c3d51b8d1bbea2f95b7c0b73b42c64190fd16281e93408f908d882411e6bf8b6",
+    "skills/ig-vault/templates/_ig-vault.md": "9bd1a898ffcff9964a224a2ed77f965d960adffa9830d03dbbab67dd534d4d2e",
+    "skills/ig-vault/templates/Ролики (Dataview).md": "2751b47bf65a8cd446a04a7f3e53b31f42d0da8d68332c9ffe6302599b550323",
+    "skills/ig-vault/vault_note.py": "1e2673f27b0c0d8b3f5bf6be893b2a7428f8ffe4ea32113d300254b01e5c4f18",
+    "skills/ig-viral/SKILL.md": "88875edb94956e75add54888553a1094322e73ed38dd8004cbcb209e4b5a3597",
+    "skills/ig-viral/hooks.json": "a7a58027467086c1f272ada67ba712a2601fb550c93c23ea73cdc399d4270e06",
+    "skills/ig-viral/hookscore.py": "b5e422c99d9b81bed162c2c84e188f5cf56a2df3568c02ef97ecb007882ee140",
+    "skills/ig-viral/swipe.py": "a1d820b34273c1ab7a122f3c35e324043a3f05be7c2fb92b07116858c7ee5e73",
+    "templates/CLAUDE.md": "42dfa5220af07872fec846742d7a0f4196a3e8dc0313f7093f36a9dba70aad3e",
+    "templates/voice.md": "a6fd5d3cea948a18fb044a91ebdef5a31986c1865ef78a93f9ed1b4cd293ae76",
+    "tests/make_edit_fixture.py": "598368871074c7c0b54eedb864ec2e3107e7459cab7f1d90854fd3ea6f548c49",
+    "tests/run_tests.py": "49535d9fab482ec1863691c84b22c3ca97c6780b71676dd0079c4d87c79afc8f",
+    "tests/test_edit.py": "f0575429e94a352fb07138bd022cb400e7db2076c1c0305a7913582d942dbf72",
+    "tests/test_vault.py": "c982fc4b0fe5f06acda357d5f981de928108fb91fcfa5b68362909af3ec08f01"
+  },
+  "excluded_git_files": [
+    ".claude-plugin/marketplace.json",
+    ".gitignore",
+    "requirements-build.txt",
+    "scripts/build_plugin.py"
+  ],
+  "source_worktree_before": {
+    ".claude-plugin/plugin.json": "14679cc1e93d143684f779039f85a0d8964606a6cc323bd848b616a982086ae8",
+    "DEPENDENCIES.json": "cce6f0a3fc4e199922415cf0648f1a945ba8de9a73bcb83d395d89aba7836e78",
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "PROMPTS.md": "9dce736ab8af9889278bd8b9ce1141569ad98434f49af64cdc7babdf80f97bc4",
+    "README.md": "91612c2c5befe5e12ad957b4a7ad5bda97dc0e0b8b3de1b0b90058b0e60be1e5",
+    "START_HERE.md": "de06669b5d02658c7373bc97dcccadb4df10319096b1c660b58a14702c0f8c4e",
+    "docs/chatgpt-compatibility.md": "eece0b9137b3aff2d32d944f06ecf3d21398bb4784ed4447697bd18d860201d0",
+    "docs/chatgpt-install.md": "b4582c779d89de67300472b32f0b0826d3640733b91ee455798cfeb669458de5",
+    "docs/plugin-updates.md": "d57847597530d79bf1eeec0a45a9707d9552f36a236e4db6753a4ff8ee4f5102",
+    "examples/caption_human.txt": "3698be5309bea8a8ed253a138cce197eee84f395897e437ddb37fe02c6287109",
+    "examples/caption_slop.txt": "2f98e0accc05faef84e47053abcfdff6049c23fa8d78eff0d22fc3a504fe4471",
+    "examples/captured.tsv": "6696a002c109d4e842adba239d44ec1eaf42eb13eef47873574ae7da6a3c13f1",
+    "examples/hooks.txt": "33b187f9a6f0a9a91c25902c1584364a7642b8b3ecdc69e9b78c06eb9d2c827c",
+    "examples/script.txt": "14887ef97ee8b24a046ca849f5016d3da4e9be488cf890e0dfc5d5fec37e0060",
+    "install.sh": "e938dc260c8f510c3ea18bbfbb05f269f97a930a0c9737957db8cee08c5ed248",
+    "plugin.json": "73b8a393ffc841520d8783bd2d731fa4480aab6c1337a2d0623585d57c966e07",
+    "skills/ig-audit/SKILL.md": "67dbe4bf290b2da6c45b60892a9047bae06a798625a7bb68c16351c52bf5476e",
+    "skills/ig-caption/SKILL.md": "91af303dbb8a9534ee87f547e723d41f4af88096f096b7cd950206625f7bf075",
+    "skills/ig-caption/caption.py": "033f61bbeff04bb2309171f0239e8e0f988765f56c7879febf2e1b9231b0ac30",
+    "skills/ig-carousel/SKILL.md": "8ce03bb101f215d745e27de323e463daac8700d868f4d9f04bf1757a860f288b",
+    "skills/ig-comment/SKILL.md": "52ebebda1c85d3da122de47cef85fa860541d7a60192da88a91953f369cd76f3",
+    "skills/ig-dm/SKILL.md": "e6ff0236345def1ec493885351137eabb99aee6470715885e4243d506a15eaae",
+    "skills/ig-edit/SKILL.md": "d12cc8cfbed395e3522d9e9833cf89c953ed01ce0119da354f7593e8a5df73db",
+    "skills/ig-edit/reel_edit.py": "2a73e8918553e867b135c01f8c832a273771790ee25a583691f39fdcca8bc2e1",
+    "skills/ig-edit/setup_mac.sh": "aaf8baca77161bb77e3340087175393dcf0fa877977d81c0afa73b5f73ac7fe0",
+    "skills/ig-human/SKILL.md": "3914c828779439f8bc08ff16f2126083e0cd50f582c2f824cd8175f4d20e2ee4",
+    "skills/ig-human/detect.py": "2cb43b07a64ceb8058076e23743848244475ae5ee3cd15290b8f24f0b3fd11f4",
+    "skills/ig-human/humanize.py": "4ffe5edd59144d40eb8f219945d845be6368bdb56de184141b58627fba953d52",
+    "skills/ig-human/slop.json": "e26bc87290cdea822cce18f909267342ff7a6f64e53592ae15c1bee3066ee315",
+    "skills/ig-plan/SKILL.md": "05b7821402f962a715d682cb5ce9efeb349d9d386e6f3837df0b34b5a57e0cf9",
+    "skills/ig-profile/SKILL.md": "4c818469852c1036bf0059362f11151963ebde13c4e26c02515a46e7025331c7",
+    "skills/ig-profile/rubric.json": "cb6a8acab35027ed57ab53ac4dac6db8747e2a2f69df208f696ca8ce20210a19",
+    "skills/ig-reel/SKILL.md": "b96b88fd6eddad805c4d3181951f2eb57bc1df89fef980c16855d4a4d5b8df0e",
+    "skills/ig-reel/beats.py": "3b6daa890063b68da704f83e3c7574e48681801088265f9ca9d4a63c2f687906",
+    "skills/ig-reel/hooks.json": "a7a58027467086c1f272ada67ba712a2601fb550c93c23ea73cdc399d4270e06",
+    "skills/ig-reel/hookscore.py": "b5e422c99d9b81bed162c2c84e188f5cf56a2df3568c02ef97ecb007882ee140",
+    "skills/ig-reply/SKILL.md": "9cc92c52a4e5050ff14993a4defd6a38a3ff5fc7d0744f201d7ba93f3a1eed94",
+    "skills/ig-repurpose/SKILL.md": "79acefb09e760cc2af285d8d9175fce44eb87e17f391c348502ceaa0ebd807d8",
+    "skills/ig-story/SKILL.md": "f8aeadd42543f8df81a90b532e111bd32efc4532ba16b141ce96ed4d448fe3b4",
+    "skills/ig-vault/SKILL.md": "c3d51b8d1bbea2f95b7c0b73b42c64190fd16281e93408f908d882411e6bf8b6",
+    "skills/ig-vault/templates/_ig-vault.md": "9bd1a898ffcff9964a224a2ed77f965d960adffa9830d03dbbab67dd534d4d2e",
+    "skills/ig-vault/templates/Ролики (Dataview).md": "2751b47bf65a8cd446a04a7f3e53b31f42d0da8d68332c9ffe6302599b550323",
+    "skills/ig-vault/vault_note.py": "1e2673f27b0c0d8b3f5bf6be893b2a7428f8ffe4ea32113d300254b01e5c4f18",
+    "skills/ig-viral/SKILL.md": "88875edb94956e75add54888553a1094322e73ed38dd8004cbcb209e4b5a3597",
+    "skills/ig-viral/hooks.json": "a7a58027467086c1f272ada67ba712a2601fb550c93c23ea73cdc399d4270e06",
+    "skills/ig-viral/hookscore.py": "b5e422c99d9b81bed162c2c84e188f5cf56a2df3568c02ef97ecb007882ee140",
+    "skills/ig-viral/swipe.py": "a1d820b34273c1ab7a122f3c35e324043a3f05be7c2fb92b07116858c7ee5e73",
+    "templates/CLAUDE.md": "42dfa5220af07872fec846742d7a0f4196a3e8dc0313f7093f36a9dba70aad3e",
+    "templates/voice.md": "a6fd5d3cea948a18fb044a91ebdef5a31986c1865ef78a93f9ed1b4cd293ae76",
+    "tests/make_edit_fixture.py": "598368871074c7c0b54eedb864ec2e3107e7459cab7f1d90854fd3ea6f548c49",
+    "tests/run_tests.py": "49535d9fab482ec1863691c84b22c3ca97c6780b71676dd0079c4d87c79afc8f",
+    "tests/test_edit.py": "f0575429e94a352fb07138bd022cb400e7db2076c1c0305a7913582d942dbf72",
+    "tests/test_vault.py": "c982fc4b0fe5f06acda357d5f981de928108fb91fcfa5b68362909af3ec08f01"
+  },
+  "source_worktree_after": {
+    ".claude-plugin/plugin.json": "14679cc1e93d143684f779039f85a0d8964606a6cc323bd848b616a982086ae8",
+    "DEPENDENCIES.json": "cce6f0a3fc4e199922415cf0648f1a945ba8de9a73bcb83d395d89aba7836e78",
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "PROMPTS.md": "9dce736ab8af9889278bd8b9ce1141569ad98434f49af64cdc7babdf80f97bc4",
+    "README.md": "91612c2c5befe5e12ad957b4a7ad5bda97dc0e0b8b3de1b0b90058b0e60be1e5",
+    "START_HERE.md": "de06669b5d02658c7373bc97dcccadb4df10319096b1c660b58a14702c0f8c4e",
+    "docs/chatgpt-compatibility.md": "eece0b9137b3aff2d32d944f06ecf3d21398bb4784ed4447697bd18d860201d0",
+    "docs/chatgpt-install.md": "b4582c779d89de67300472b32f0b0826d3640733b91ee455798cfeb669458de5",
+    "docs/plugin-updates.md": "d57847597530d79bf1eeec0a45a9707d9552f36a236e4db6753a4ff8ee4f5102",
+    "examples/caption_human.txt": "3698be5309bea8a8ed253a138cce197eee84f395897e437ddb37fe02c6287109",
+    "examples/caption_slop.txt": "2f98e0accc05faef84e47053abcfdff6049c23fa8d78eff0d22fc3a504fe4471",
+    "examples/captured.tsv": "6696a002c109d4e842adba239d44ec1eaf42eb13eef47873574ae7da6a3c13f1",
+    "examples/hooks.txt": "33b187f9a6f0a9a91c25902c1584364a7642b8b3ecdc69e9b78c06eb9d2c827c",
+    "examples/script.txt": "14887ef97ee8b24a046ca849f5016d3da4e9be488cf890e0dfc5d5fec37e0060",
+    "install.sh": "e938dc260c8f510c3ea18bbfbb05f269f97a930a0c9737957db8cee08c5ed248",
+    "plugin.json": "73b8a393ffc841520d8783bd2d731fa4480aab6c1337a2d0623585d57c966e07",
+    "skills/ig-audit/SKILL.md": "67dbe4bf290b2da6c45b60892a9047bae06a798625a7bb68c16351c52bf5476e",
+    "skills/ig-caption/SKILL.md": "91af303dbb8a9534ee87f547e723d41f4af88096f096b7cd950206625f7bf075",
+    "skills/ig-caption/caption.py": "033f61bbeff04bb2309171f0239e8e0f988765f56c7879febf2e1b9231b0ac30",
+    "skills/ig-carousel/SKILL.md": "8ce03bb101f215d745e27de323e463daac8700d868f4d9f04bf1757a860f288b",
+    "skills/ig-comment/SKILL.md": "52ebebda1c85d3da122de47cef85fa860541d7a60192da88a91953f369cd76f3",
+    "skills/ig-dm/SKILL.md": "e6ff0236345def1ec493885351137eabb99aee6470715885e4243d506a15eaae",
+    "skills/ig-edit/SKILL.md": "d12cc8cfbed395e3522d9e9833cf89c953ed01ce0119da354f7593e8a5df73db",
+    "skills/ig-edit/reel_edit.py": "2a73e8918553e867b135c01f8c832a273771790ee25a583691f39fdcca8bc2e1",
+    "skills/ig-edit/setup_mac.sh": "aaf8baca77161bb77e3340087175393dcf0fa877977d81c0afa73b5f73ac7fe0",
+    "skills/ig-human/SKILL.md": "3914c828779439f8bc08ff16f2126083e0cd50f582c2f824cd8175f4d20e2ee4",
+    "skills/ig-human/detect.py": "2cb43b07a64ceb8058076e23743848244475ae5ee3cd15290b8f24f0b3fd11f4",
+    "skills/ig-human/humanize.py": "4ffe5edd59144d40eb8f219945d845be6368bdb56de184141b58627fba953d52",
+    "skills/ig-human/slop.json": "e26bc87290cdea822cce18f909267342ff7a6f64e53592ae15c1bee3066ee315",
+    "skills/ig-plan/SKILL.md": "05b7821402f962a715d682cb5ce9efeb349d9d386e6f3837df0b34b5a57e0cf9",
+    "skills/ig-profile/SKILL.md": "4c818469852c1036bf0059362f11151963ebde13c4e26c02515a46e7025331c7",
+    "skills/ig-profile/rubric.json": "cb6a8acab35027ed57ab53ac4dac6db8747e2a2f69df208f696ca8ce20210a19",
+    "skills/ig-reel/SKILL.md": "b96b88fd6eddad805c4d3181951f2eb57bc1df89fef980c16855d4a4d5b8df0e",
+    "skills/ig-reel/beats.py": "3b6daa890063b68da704f83e3c7574e48681801088265f9ca9d4a63c2f687906",
+    "skills/ig-reel/hooks.json": "a7a58027467086c1f272ada67ba712a2601fb550c93c23ea73cdc399d4270e06",
+    "skills/ig-reel/hookscore.py": "b5e422c99d9b81bed162c2c84e188f5cf56a2df3568c02ef97ecb007882ee140",
+    "skills/ig-reply/SKILL.md": "9cc92c52a4e5050ff14993a4defd6a38a3ff5fc7d0744f201d7ba93f3a1eed94",
+    "skills/ig-repurpose/SKILL.md": "79acefb09e760cc2af285d8d9175fce44eb87e17f391c348502ceaa0ebd807d8",
+    "skills/ig-story/SKILL.md": "f8aeadd42543f8df81a90b532e111bd32efc4532ba16b141ce96ed4d448fe3b4",
+    "skills/ig-vault/SKILL.md": "c3d51b8d1bbea2f95b7c0b73b42c64190fd16281e93408f908d882411e6bf8b6",
+    "skills/ig-vault/templates/_ig-vault.md": "9bd1a898ffcff9964a224a2ed77f965d960adffa9830d03dbbab67dd534d4d2e",
+    "skills/ig-vault/templates/Ролики (Dataview).md": "2751b47bf65a8cd446a04a7f3e53b31f42d0da8d68332c9ffe6302599b550323",
+    "skills/ig-vault/vault_note.py": "1e2673f27b0c0d8b3f5bf6be893b2a7428f8ffe4ea32113d300254b01e5c4f18",
+    "skills/ig-viral/SKILL.md": "88875edb94956e75add54888553a1094322e73ed38dd8004cbcb209e4b5a3597",
+    "skills/ig-viral/hooks.json": "a7a58027467086c1f272ada67ba712a2601fb550c93c23ea73cdc399d4270e06",
+    "skills/ig-viral/hookscore.py": "b5e422c99d9b81bed162c2c84e188f5cf56a2df3568c02ef97ecb007882ee140",
+    "skills/ig-viral/swipe.py": "a1d820b34273c1ab7a122f3c35e324043a3f05be7c2fb92b07116858c7ee5e73",
+    "templates/CLAUDE.md": "42dfa5220af07872fec846742d7a0f4196a3e8dc0313f7093f36a9dba70aad3e",
+    "templates/voice.md": "a6fd5d3cea948a18fb044a91ebdef5a31986c1865ef78a93f9ed1b4cd293ae76",
+    "tests/make_edit_fixture.py": "598368871074c7c0b54eedb864ec2e3107e7459cab7f1d90854fd3ea6f548c49",
+    "tests/run_tests.py": "49535d9fab482ec1863691c84b22c3ca97c6780b71676dd0079c4d87c79afc8f",
+    "tests/test_edit.py": "f0575429e94a352fb07138bd022cb400e7db2076c1c0305a7913582d942dbf72",
+    "tests/test_vault.py": "c982fc4b0fe5f06acda357d5f981de928108fb91fcfa5b68362909af3ec08f01"
+  }
+}
