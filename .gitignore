@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+build/
+dist/
+*.zip
+!packages/blog-chatgpt.zip
+.env
+.env.*
+creds
+credentials
+auth.json
+!templates/CLAUDE.md

@@ -1,4 +1,45 @@
-# blog - скиллы Claude для Инстаграма на русском
+# blog — скиллы для Claude и ChatGPT
+
+Одна общая папка `skills/` содержит все 15 скиллов. Claude использует манифесты
+в `.claude-plugin/`, ChatGPT — корневой `plugin.json` формата Agent Plugins 1.0.
+Исходные `SKILL.md`, скрипты и ресурсы одинаковы для обеих поставок.
+
+## Быстрая установка
+
+| Платформа | Как добавить |
+| --- | --- |
+| Claude Code | Выполнить две команды ниже, затем выбрать скилл `blog` |
+| Claude web / приложение | Добавить `block2busted/insta-skills` как marketplace в настройках Plugins |
+| ChatGPT | Скачать готовый ZIP и импортировать его как личный приватный плагин через доступный интерфейс Plugins или Plugin Creator |
+
+```bash
+claude plugin marketplace add block2busted/insta-skills
+claude plugin install blog@blog-skills
+```
+
+Для установки Claude только в папку блога используется существующий `install.sh`.
+Подробный сценарий приведён ниже и в `START_HERE.md`.
+
+Для ChatGPT скачайте [готовый ZIP](https://github.com/block2busted/insta-skills/blob/main/packages/blog-chatgpt.zip?raw=true) и следуйте
+[инструкции личной установки](docs/chatgpt-install.md). После импорта проверьте
+наличие 15 skills и приватную аудиторию плагина. Установка в аккаунт выполняется
+отдельным шагом после подготовки пакета.
+
+Администратор ChatGPT workspace также может импортировать существующий
+Claude-compatible marketplace из этого репозитория. Доступные способы личного
+импорта зависят от интерфейса аккаунта.
+
+ChatGPT Plus и iPhone поддерживают плагины, а выполнение конкретного скилла
+зависит от доступных инструментов. Монтаж требует подходящей среды на Mac.
+Сохранённые Claude-пути и остальные ограничения перечислены в
+[матрице совместимости](docs/chatgpt-compatibility.md).
+
+Для обновления исходников и готового ZIP используйте
+[процедуру сборки и обновления](docs/plugin-updates.md). Внешние зависимости
+перечислены в `DEPENDENCIES.json`, происхождение файлов текущего ZIP — в
+`packages/source-manifest.json`.
+
+## О проекте
 
 Плагин `blog`: пятнадцать скиллов одной группой, отдельно от ваших скиллов для
 разработки. Тринадцать - русская адаптация Основа - [instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill)

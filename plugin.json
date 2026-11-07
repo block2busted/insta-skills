@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "blog",
+  "version": "1.0.0",
+  "description": "15 скиллов для ведения Инстаграм-блога на русском: рилсы, карусели, сторис, подписи, монтаж, архив, ответы и аналитика",
+  "author": {
+    "name": "block2busted"
+  },
+  "repository": "https://github.com/block2busted/insta-skills",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Blog Skills",
+        "shortDescription": "15 скиллов для Инстаграма",
+        "longDescription": "15 скиллов для ведения Инстаграм-блога на русском: рилсы, карусели, сторис, подписи, монтаж, архив, ответы и аналитика",
+        "developerName": "block2busted",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "Помоги подготовить контент для моего Инстаграм-блога."
+      }
+    }
+  }
+}

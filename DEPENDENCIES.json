@@ -1,0 +1,105 @@
+{
+  "status": "Перечень зависимостей, установщик среды автоматически не запускается.",
+  "source_version_constraints": "Версии внешних зависимостей в исходном setup_mac.sh не закреплены.",
+  "python": {
+    "version": "Python 3; точный минимальный релиз не объявлен автором",
+    "standard_library_scripts": [
+      "ig-caption/caption.py",
+      "ig-human/humanize.py",
+      "ig-human/detect.py",
+      "ig-reel/beats.py",
+      "ig-reel/hookscore.py",
+      "ig-viral/swipe.py",
+      "ig-viral/hookscore.py",
+      "ig-vault/vault_note.py"
+    ],
+    "local_imports": [
+      "ig-human/detect.py → humanize.py",
+      "ig-viral/swipe.py → hookscore.py"
+    ]
+  },
+  "video_runtime": {
+    "skill": "ig-edit",
+    "commands": [
+      "ffmpeg",
+      "ffprobe"
+    ],
+    "ffmpeg_features": [
+      "libass",
+      "zscale",
+      "zoompan",
+      "H.264",
+      "ProRes"
+    ],
+    "mac_acceleration": "VideoToolbox при наличии поддержки в FFmpeg",
+    "speech_backends": [
+      {
+        "package": "mlx-whisper",
+        "when": "macOS Apple Silicon",
+        "model": "mlx-community/whisper-large-v3-turbo"
+      },
+      {
+        "package": "faster-whisper",
+        "when": "Intel Mac или другие поддержанные системы",
+        "model": "large-v3-turbo"
+      },
+      {
+        "package": "openai-whisper",
+        "when": "альтернативный backend, поддержанный reel_edit.py"
+      }
+    ],
+    "model_download": "Около 1,5 ГБ по исходной инструкции; веса модели в ZIP не включены.",
+    "other": [
+      "Доступ к исходным видео на Mac",
+      "Системные шрифты",
+      "Homebrew для исходного setup_mac.sh",
+      "Сетевой доступ к PyPI и хостингу моделей"
+    ],
+    "installer_python_module": "huggingface_hub.snapshot_download для загрузки MLX-модели",
+    "installer": "skills/ig-edit/setup_mac.sh"
+  },
+  "external_capabilities": [
+    {
+      "skills": [
+        "ig-viral",
+        "ig-profile",
+        "ig-audit",
+        "ig-repurpose"
+      ],
+      "requires": "Переданные пользователем данные либо доступные средства веб-поиска и чтения источников"
+    },
+    {
+      "skills": [
+        "ig-carousel"
+      ],
+      "requires": "Среда рендера HTML в изображения для файлов слайдов"
+    },
+    {
+      "skills": [
+        "ig-vault"
+      ],
+      "requires": "Отдельно подключённый Obsidian MCP либо разрешённая локальная папка/git-клон; инструкции содержат ручной файловый fallback"
+    },
+    {
+      "skills": [
+        "ig-edit"
+      ],
+      "requires": "Mac с выполнением команд; для управления с iPhone — отдельное подключение к Mac"
+    }
+  ],
+  "bundled_resources": {
+    "json": [
+      "skills/ig-human/slop.json",
+      "skills/ig-profile/rubric.json",
+      "skills/ig-reel/hooks.json",
+      "skills/ig-viral/hooks.json"
+    ],
+    "templates": [
+      "templates/voice.md",
+      "templates/CLAUDE.md",
+      "skills/ig-vault/templates/_ig-vault.md",
+      "skills/ig-vault/templates/Ролики (Dataview).md"
+    ]
+  },
+  "access_configuration": "Подключения, endpoint конфигурации, пользовательские данные и секреты в пакет не включены."
+}
