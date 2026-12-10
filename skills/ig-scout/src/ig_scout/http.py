@@ -38,7 +38,42 @@ XHR = {
     "Sec-Fetch-Dest": "empty",
 }
 DEFAULT_CACHE_DIR = Path(os.environ.get("IG_SCOUT_CACHE_DIR", ".cache/http"))
-DEFAULT_PROXY = os.environ.get("IG_SCOUT_PROXY", "http://127.0.0.1:10819")
+PROXY_HINT = (
+    "прокси не задан. Один раз: bash setup.sh --proxy http://127.0.0.1:PORT "
+    "(запишет IG_SCOUT_PROXY в ~/.ig-blog/scout.env), или export IG_SCOUT_PROXY=URL, или --proxy URL. "
+    "Без прокси - только в облачной среде: --direct или IG_SCOUT_DIRECT=1"
+)
+
+
+def config_path():
+    return Path.home() / ".ig-blog" / "scout.env"
+
+
+def read_env_file(path):
+    values = {}
+    try:
+        lines = Path(path).read_text().splitlines()
+    except OSError:
+        return values
+    for line in lines:
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        key = key.strip().removeprefix("export ").strip()
+        values[key] = value.strip().strip("'\"")
+    return values
+
+
+def resolve_proxy(cli_proxy=None, environ=None, path=None):
+    environ = os.environ if environ is None else environ
+    return (cli_proxy or environ.get("IG_SCOUT_PROXY")
+            or read_env_file(path or config_path()).get("IG_SCOUT_PROXY") or None)
+
+
+def direct_requested(cli_direct=False, environ=None):
+    environ = os.environ if environ is None else environ
+    return bool(cli_direct) or environ.get("IG_SCOUT_DIRECT", "").strip().lower() in ("1", "true", "yes")
 
 
 @dataclass
@@ -64,10 +99,13 @@ class Stats:
 class Http:
     def __init__(self, cache_dir=DEFAULT_CACHE_DIR, cache_ttl=12 * 3600, min_interval=3.0, jitter=1.5,
                  retries=2, backoff=20.0, transport=None, sleep=time.sleep, clock=time.monotonic, verbose=False,
-                 proxy=DEFAULT_PROXY):
-        if transport is None and not proxy:
-            raise ProxyRequired("живые запросы к площадкам только через прокси: задайте --proxy или IG_SCOUT_PROXY")
+                 proxy=None, direct=False):
+        if direct:
+            proxy = None
+        elif not proxy:
+            raise ProxyRequired(PROXY_HINT)
         self.proxy = proxy
+        self.direct = direct
         self.client = httpx.Client(
             timeout=30, follow_redirects=False, transport=transport, proxy=None if transport else proxy,
             headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9,ru;q=0.8"},

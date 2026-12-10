@@ -4,8 +4,9 @@ from urllib.parse import parse_qs
 import httpx
 import pytest
 
+from ig_scout import cli
 from ig_scout.errors import LoginRequired, ProxyRequired, RateLimited
-from ig_scout.http import Http
+from ig_scout.http import Http, config_path, direct_requested, resolve_proxy
 from ig_scout.instagram import Instagram, merge_ssr_user
 
 HOME = '<html><script>["LSD",[],{"token":"TESTLSD"},123]</script></html>'
@@ -14,6 +15,7 @@ HOME = '<html><script>["LSD",[],{"token":"TESTLSD"},123]</script></html>'
 def make_http(handler, tmp_path=None, **kw):
     kw.setdefault("sleep", lambda s: None)
     kw.setdefault("min_interval", 0)
+    kw.setdefault("proxy", "http://proxy.test:3128")
     return Http(cache_dir=tmp_path, transport=httpx.MockTransport(handler), **kw)
 
 
@@ -24,6 +26,71 @@ def graphql_form(request):
 def test_proxy_required():
     with pytest.raises(ProxyRequired):
         Http(cache_dir=None, proxy=None)
+    with pytest.raises(ProxyRequired):
+        make_http(lambda r: httpx.Response(200), proxy=None)
+
+
+def test_cli_without_proxy_fails_with_hint(capsys):
+    assert resolve_proxy() is None
+    assert cli.main(["ig", "post", "DejEYkfAPMZ"]) == 2
+    err = capsys.readouterr().err
+    assert "ProxyRequired" in err and "scout.env" in err and "--direct" in err
+
+
+def test_proxy_from_scout_env(monkeypatch):
+    path = config_path()
+    path.parent.mkdir(parents=True)
+    path.write_text("# локальная настройка\nIG_SCOUT_PROXY=http://user:pass@proxy.test:8080\n")
+    assert resolve_proxy() == "http://user:pass@proxy.test:8080"
+    monkeypatch.setenv("IG_SCOUT_PROXY", "http://env.test:1")
+    assert resolve_proxy() == "http://env.test:1"
+    assert resolve_proxy("http://cli.test:2") == "http://cli.test:2"
+
+
+def test_cli_uses_proxy_from_scout_env(monkeypatch):
+    config_path().parent.mkdir(parents=True)
+    config_path().write_text("IG_SCOUT_PROXY=http://proxy.test:8080\n")
+    seen = {}
+
+    def fake_http(**kw):
+        seen.update(kw)
+        raise ProxyRequired("стоп до сети")
+
+    monkeypatch.setattr(cli, "Http", fake_http)
+    assert cli.main(["ig", "post", "DejEYkfAPMZ"]) == 2
+    assert seen["proxy"] == "http://proxy.test:8080" and not seen["direct"]
+
+
+def test_direct_flag_and_env(monkeypatch):
+    assert not direct_requested()
+    assert direct_requested(True)
+    monkeypatch.setenv("IG_SCOUT_DIRECT", "1")
+    assert direct_requested()
+    assert Http(cache_dir=None, proxy=None, direct=True).proxy is None
+
+
+def test_cli_direct_works_without_proxy(monkeypatch, capsys, fixture_json):
+    post = fixture_json("ig_post.json")
+    ssr = {"require": [[{"__bbox": {"result": post}}]]}
+    page = f'<script type="application/json">{json.dumps(ssr, ensure_ascii=False)}</script>'
+
+    def handler(request):
+        if request.url.path == "/":
+            return httpx.Response(200, text=HOME)
+        if request.url.path == "/api/graphql":
+            return httpx.Response(200, text="<html>blocked</html>")
+        return httpx.Response(200, text=page)
+
+    seen = {}
+
+    def mocked_http(**kw):
+        seen.update(kw)
+        return Http(transport=httpx.MockTransport(handler), sleep=lambda s: None, **kw)
+
+    monkeypatch.setattr(cli, "Http", mocked_http)
+    assert cli.main(["--direct", "--no-cache", "ig", "post", "DejEYkfAPMZ", "--json"]) == 0
+    assert seen["proxy"] is None and seen["direct"] is True
+    assert json.loads(capsys.readouterr().out)["likes"] == 28079
 
 
 def test_retry_on_429_then_success():

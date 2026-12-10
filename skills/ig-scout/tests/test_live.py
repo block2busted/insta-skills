@@ -1,7 +1,7 @@
 import pytest
 
 from ig_scout.errors import NotAvailable
-from ig_scout.http import DEFAULT_PROXY, Http
+from ig_scout.http import Http, direct_requested, resolve_proxy
 from ig_scout.instagram import Instagram
 from ig_scout.tiktok import TikTok
 
@@ -10,9 +10,11 @@ pytestmark = pytest.mark.live
 
 @pytest.fixture(scope="module")
 def http():
-    if not DEFAULT_PROXY:
-        pytest.skip("нужен прокси: IG_SCOUT_PROXY")
-    return Http(min_interval=4.0)
+    direct = direct_requested()
+    proxy = resolve_proxy()
+    if not proxy and not direct:
+        pytest.skip("нужен прокси: IG_SCOUT_PROXY или ~/.ig-blog/scout.env")
+    return Http(min_interval=4.0, proxy=proxy, direct=direct)
 
 
 def test_ig_post_reference(http):

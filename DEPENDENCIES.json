@@ -67,7 +67,7 @@
     "test_packages": [
       "pytest>=8"
     ],
-    "network": "Доступ к instagram.com и tiktok.com только через HTTP-прокси (--proxy или IG_SCOUT_PROXY, по умолчанию http://127.0.0.1:10819); без прокси запросы не отправляются",
+    "network": "Доступ к instagram.com и tiktok.com через HTTP-прокси пользователя: --proxy, IG_SCOUT_PROXY или строка IG_SCOUT_PROXY=URL в локальном ~/.ig-blog/scout.env (пишет setup.sh --proxy URL), значения по умолчанию нет; без прокси запросы не отправляются (ProxyRequired), кроме явного --direct или IG_SCOUT_DIRECT=1 в облачной среде",
     "installer": "skills/ig-scout/setup.sh",
     "install_location": "~/.ig-blog/scout-venv, рабочая копия кода ~/.ig-blog/scout, команда ~/.ig-blog/bin/ig-scout, кэш ответов ~/.ig-blog/scout-cache",
     "tests": "skills/ig-scout/tests: юнит-тесты на сохранённых ответах без сети; живые тесты только с -m live"
@@ -104,7 +104,7 @@
       "skills": [
         "ig-scout"
       ],
-      "requires": "Python 3.11+, сеть и HTTP-прокси на машине пользователя; без них скилл работает только как инструкция и разбор присланных данных"
+      "requires": "Для инструмента: Python 3.11+, сеть и HTTP-прокси пользователя; без них скилл ищет встроенным веб-поиском ассистента и разбирает присланные данные, цифры только видимые в источнике"
     }
   ],
   "bundled_resources": {

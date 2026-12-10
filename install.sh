@@ -69,4 +69,4 @@ echo
 echo "Готово. Работа с блогом: cd \"$BLOG\" && claude"
 echo "Скиллы: /blog:ig-reel, /blog:ig-edit, /blog:ig-vault, /blog:ig-scout ... или просто задачей словами."
 echo "Для монтажа один раз: bash \"$HERE/skills/ig-edit/setup_mac.sh\""
-echo "Для поиска референсов один раз: bash \"$HERE/skills/ig-scout/setup.sh\" (нужен прокси)"
+echo "Для поиска референсов один раз: bash \"$HERE/skills/ig-scout/setup.sh\" --proxy http://127.0.0.1:PORT (адрес вашего прокси)"

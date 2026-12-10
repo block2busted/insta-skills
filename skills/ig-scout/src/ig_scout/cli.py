@@ -7,7 +7,7 @@ from datetime import datetime, timezone
 import httpx
 
 from .errors import ScoutError
-from .http import DEFAULT_CACHE_DIR, DEFAULT_PROXY, Http
+from .http import DEFAULT_CACHE_DIR, Http, direct_requested, resolve_proxy
 from .instagram import Instagram, normalize_keyword
 from .tiktok import TikTok
 
@@ -150,8 +150,9 @@ def add_filters(p, sort_default="views"):
 
 def build_parser():
     ap = argparse.ArgumentParser(prog="ig-scout", description="Поиск Reels/TikTok без входа в аккаунт")
-    ap.add_argument("--proxy", default=DEFAULT_PROXY,
-                    help="обязательный прокси для запросов к площадкам (env IG_SCOUT_PROXY), по умолчанию %(default)s")
+    ap.add_argument("--proxy", help="прокси для запросов к площадкам; иначе IG_SCOUT_PROXY или ~/.ig-blog/scout.env")
+    ap.add_argument("--direct", action="store_true",
+                    help="без прокси, только для облачных сред (Codex cloud, VPS); то же IG_SCOUT_DIRECT=1")
     ap.add_argument("--no-cache", action="store_true")
     ap.add_argument("--cache-dir", default=str(DEFAULT_CACHE_DIR))
     ap.add_argument("--cache-ttl", type=float, default=12, help="часы")
@@ -206,8 +207,10 @@ def main(argv=None):
     code = 0
     http = None
     try:
+        direct = direct_requested(args.direct)
         http = Http(cache_dir=None if args.no_cache else args.cache_dir, cache_ttl=args.cache_ttl * 3600,
-                    min_interval=args.interval, verbose=args.verbose, proxy=args.proxy)
+                    min_interval=args.interval, verbose=args.verbose,
+                    proxy=None if direct else resolve_proxy(args.proxy), direct=direct)
         client = Instagram(http) if args.client == "ig" else TikTok(http)
         args.func(args, client)
     except (ScoutError, httpx.HTTPError) as e:

@@ -42,7 +42,8 @@ def test_user_videos(fixture_text, fixture_json):
             return httpx.Response(200, text=json.dumps(fixture_json("tt_creator_items.json")))
         return httpx.Response(404)
 
-    http = Http(cache_dir=None, transport=httpx.MockTransport(handler), sleep=lambda s: None, min_interval=0)
+    http = Http(cache_dir=None, transport=httpx.MockTransport(handler), sleep=lambda s: None, min_interval=0,
+                proxy="http://proxy.test:3128")
     profile, videos = TikTok(http).user_videos("@stellan.lab", limit=10)
     assert profile.username == "stellan.lab"
     assert len(videos) == 2
@@ -50,6 +51,7 @@ def test_user_videos(fixture_text, fixture_json):
 
 
 def test_search_not_available():
-    http = Http(cache_dir=None, transport=httpx.MockTransport(lambda r: httpx.Response(500)))
+    http = Http(cache_dir=None, transport=httpx.MockTransport(lambda r: httpx.Response(500)),
+                proxy="http://proxy.test:3128")
     with pytest.raises(NotAvailable):
         TikTok(http).search("netcode")
