@@ -15,3 +15,5 @@ creds
 credentials
 auth.json
 !templates/CLAUDE.md
+mcp-server/blog-mcp.env
+mcp-server/data/

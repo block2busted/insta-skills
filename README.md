@@ -137,6 +137,8 @@ TikTok - ролики профиля и ролик по ссылке. Резул
   облачном чате скилл ищет веб-поиском ChatGPT (`site:instagram.com/reel ...`,
   `site:tiktok.com ...`) и показывает цифры, только если они видны в источнике
   (см. [матрицу совместимости](docs/chatgpt-compatibility.md)).
+- ChatGPT и Codex с коннектором Blog Skills: задача словами, цифры приходят
+  из `ig_search` на сервере (см. [коннектор](docs/chatgpt-connector-iphone.md)).
 - Без Claude: `~/.ig-blog/bin/ig-scout ig search "компас" "compass" --enrich 5`.
 
 **Ограничения.**
@@ -156,6 +158,33 @@ TikTok - ролики профиля и ролик по ссылке. Резул
   только внутренний ресёрч малыми объёмами (сотни запросов в день, не
   тысячи), риск - блокировка IP прокси. Внутренние запросы Instagram
   меняются, и тогда код придётся править.
+
+## Коннектор для ChatGPT и Codex (`mcp-server/`)
+
+Один MCP-сервер `blog` на весь набор: живой поиск референсов `ig-scout`
+(`ig_search`, `ig_profile`, `ig_post`, `tt_profile`, `tt_video`), инструкции
+всех скиллов (`list_skills`, `get_skill`, ресурсы `skill://<имя>/SKILL.md`),
+скрипты на стандартной библиотеке (`hook_score`, `reel_beats`, `caption_check`,
+`humanize_text`, `detect_ai_text`, `swipe_rank`) и `search`/`fetch` для Deep
+Research. Все инструменты только читают. Монтаж `ig-edit` и архив `ig-vault`
+в коннектор не входят: им нужны FFmpeg, распознавание речи и Obsidian на Маке.
+
+- Транспорт Streamable HTTP, путь `/<секрет>/mcp`. ChatGPT подключает свой
+  MCP только с OAuth или без авторизации, а свой заголовок с токеном передать
+  не может. Поэтому защита - секрет в пути (не меньше 24 символов,
+  `BLOG_MCP_TOKEN`). Без секрета сервер слушает только `127.0.0.1`.
+- Лимиты: `BLOG_MCP_REQ_PER_MIN` (20) и `BLOG_MCP_REQ_PER_DAY` (300) сетевых
+  запросов к площадкам. Кэш ответов на 12 часов, как у CLI. Не больше 6
+  формулировок и 5 дозапросов на один вызов.
+- Запуск: `cp mcp-server/env.example mcp-server/blog-mcp.env`, заполнить,
+  `mkdir -p mcp-server/data && sudo chown 1501:1501 mcp-server/data`,
+  `cd mcp-server && docker compose up -d --build`. Контейнер слушает
+  `127.0.0.1:8091`, наружу его выводит HTTPS-прокси (например, Tailscale Funnel
+  с отдельным путём `--set-path=/<секрет>`).
+- Тесты без сети: `cd mcp-server && python -m pytest` (нужны `mcp`, `httpx`,
+  `uvicorn`, `pytest`, `anyio`).
+- Подключение в ChatGPT, на iPhone и в Codex:
+  [docs/chatgpt-connector-iphone.md](docs/chatgpt-connector-iphone.md).
 
 ## Честно об ограничениях
 
@@ -288,6 +317,7 @@ tests/test_vault.py                проверка архива: слияние
 skills/ig-scout/src/ig_scout/      поиск Reels/TikTok: ig search|tag|profile|post, tt profile|video
 skills/ig-scout/setup.sh           установка поиска на Маке (в ~/.ig-blog/), --check - с тестами
 skills/ig-scout/tests/             юнит-тесты поиска на сохранённых ответах (live - только -m live)
+mcp-server/                        коннектор MCP для ChatGPT и Codex: Dockerfile, compose.yaml, тесты
 ```
 
 ## Лицензия

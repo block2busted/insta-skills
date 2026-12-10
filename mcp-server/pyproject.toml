@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blog-mcp"
+version = "0.1.0"
+description = "MCP-коннектор Blog Skills: поиск референсов ig-scout, инструкции и скрипты скиллов"
+requires-python = ">=3.11"
+dependencies = ["mcp>=2.3,<3", "httpx>=0.27", "uvicorn>=0.30"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "anyio>=4"]
+
+[project.scripts]
+blog-mcp = "blog_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "../skills/ig-scout/src"]

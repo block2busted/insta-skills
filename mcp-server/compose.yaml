@@ -1,0 +1,27 @@
+# Запуск рядом с репозиторием: cd mcp-server && docker compose up -d --build
+# Настройки - в blog-mcp.env (образец env.example), кэш и лимиты - в ./data (владелец uid 1501).
+name: blog-mcp
+
+services:
+  blog-mcp:
+    build:
+      context: ..
+      dockerfile: mcp-server/Dockerfile
+    image: blog-mcp:local
+    container_name: blog-mcp
+    restart: unless-stopped
+    mem_limit: 192m
+    pids_limit: 64
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp
+    env_file:
+      - blog-mcp.env
+    volumes:
+      - ./data:/data
+    ports:
+      - "127.0.0.1:8091:8091"
