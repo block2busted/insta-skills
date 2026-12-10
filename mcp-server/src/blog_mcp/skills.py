@@ -16,7 +16,7 @@ MAX_TEXT = 20_000
 SKILL_TOOLS = {
     "ig-scout": ["ig_search", "ig_profile", "ig_post", "tt_profile", "tt_video"],
     "ig-reel": ["hook_score", "reel_beats"],
-    "ig-viral": ["hook_score", "swipe_rank", "ig_search", "ig_profile"],
+    "ig-viral": ["hook_score", "swipe_rank", "ig_search", "ig_profile", "ig_post", "tt_profile"],
     "ig-caption": ["caption_check"],
     "ig-human": ["humanize_text", "detect_ai_text"],
 }
