@@ -1,0 +1,133 @@
+{
+ "data": {
+  "xig_logged_out_popular_search_media_info": {
+   "edges": [
+    {
+     "node": {
+      "__typename": "XIGPolarisVideoMedia",
+      "code": "DbPi5ClM__K",
+      "pk": "3949528851590414282",
+      "user": {
+       "username": "maxxpc_ru",
+       "pk": "49817132413"
+      },
+      "__isXIGPolarisMedia": "XIGPolarisVideoMedia",
+      "caption": {
+       "text": "Как уменьшить пинг за счет интернета? \n\n#пк #сборкапк #игры #видеоигры #пинг"
+      },
+      "display_uri": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/758368251_18080901185660414_177108721717991300_n.jpg",
+      "like_and_view_counts_disabled": false,
+      "taken_at": 1785040646,
+      "play_count": 98449,
+      "video_versions": [
+       {
+        "url": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQMsxaTrfTm66fao63aB2U0GRP4XYpaPetPUT9kkvn3wu-TPdVAHqipSBQsF7VYqM_FNP_raMlOv0rkq2jcItp4NLU6XX0lnSz355w4.mp4",
+        "type": 101
+       }
+      ],
+      "id": "POLARIS_3949528851590414282"
+     },
+     "cursor": "AQHT9V_Fy2Kgug2irDXCFx2iUrg8ILx0bSmRcpI7FDDW9o8QNNyplqCtVX0Qh660RpxS"
+    },
+    {
+     "node": {
+      "__typename": "XIGPolarisVideoMedia",
+      "code": "DdBKAe4IUje",
+      "pk": "3981507559191300318",
+      "user": {
+       "username": "igor_ivanoff_",
+       "pk": "1512998378"
+      },
+      "__isXIGPolarisMedia": "XIGPolarisVideoMedia",
+      "caption": {
+       "text": "Пинг от бывшей: как распознать и что делать"
+      },
+      "display_uri": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/800826181_18619769647038379_274975226009938297_n.jpg",
+      "like_and_view_counts_disabled": false,
+      "taken_at": 1788852738,
+      "play_count": 11666,
+      "video_versions": [
+       {
+        "url": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQMsiSmQd02N7yyePt6E43BF6iOsolzNPnmbsfRAovU_AOz01muY1_xx2QMcTLk_2s3pzwtCiZZYxZNByT8EBSZdMD-P6n9gI8J6Vl8.mp4",
+        "type": 101
+       }
+      ],
+      "id": "POLARIS_3981507559191300318"
+     },
+     "cursor": "AQHTD8CaKL6GWp5j3L5UrskYO4rxEz-xJSjNltHOCr_KquXdMmMgrAuAQH_OvY83TUVB"
+    },
+    {
+     "node": {
+      "__typename": "XIGPolarisVideoMedia",
+      "code": "DdO6vPxIs-9",
+      "pk": "3985381053713010621",
+      "user": {
+       "username": "supervictorr",
+       "pk": "8681987302"
+      },
+      "__isXIGPolarisMedia": "XIGPolarisVideoMedia",
+      "caption": {
+       "text": "💻 Что такое пинг?\n\nПинг - это время, за которое данные доходят до другого устройства и возвращаются обратно.\n\nИзмеряется он в миллисекундах (мс).\n\nЧем меньше значение пинга, тем быстрее происходит обмен данными.\n\nНапример:\n • ⚡ 10-20 мс - отлично;\n • 👍 40 мс - комфортно;\n • ⚠️ 150+ мс - уже могут появляться задержки.\n\nИменно поэтому в онлайн-играх, видеозвонках и при удаленной работе высокий пинг может вызывать лаги и задержку реакции.\n\nВажно знать\n • Пинг показывает время отклика, а не скорость интернета.\n • Даже при высокой скорости соединения пинг может быть большим.\n • На пинг влияют расстояние до сервера, качество маршрута и загруженность сети.\n\n💡 Как ответить на собеседовании\n\nПинг - это время прохождения сетевого пакета от одного устройства до другого и обратно, измеряемое в миллисекундах. Он используется для оценки задержки в сети."
+      },
+      "display_uri": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/808507166_18277762228291303_6734665748114800419_n.jpg",
+      "like_and_view_counts_disabled": false,
+      "taken_at": 1789314526,
+      "play_count": 7827,
+      "video_versions": [
+       {
+        "url": "https://scontent-fra3-1.cdninstagram.com/o1/v/t2/f2/m86/AQPj1ZrbGCXzw6l_ke1UQdYc6aNObXlobV1_hasCOeWYYiQlc7ck5uPTdrVaOm2_bekaJ_MhXQfaNZ-oN7n81p38Fi9aP8GgB5UC73Q.mp4",
+        "type": 101
+       }
+      ],
+      "id": "POLARIS_3985381053713010621"
+     },
+     "cursor": "AQHT6BnHCLPPTqmtbkmBvuJLVkiOgnhyMsRq179T5wLIcmVE6yxGfx794pfxX_G2szzX"
+    }
+   ],
+   "page_info": {
+    "start_cursor": "AQHTTIvmJ3ySdGk-DzmhnOgoDrzYA10eaGakNVOX3bCtS2i_XV8zMTfUx33lLQKaQBAX",
+    "end_cursor": "AQHTK_ExjryD9FewOuhqNOzSZy0k0x-wjNQ-YKmdbP0GuV2G5Zpma9egGj1WW_woafkx",
+    "has_next_page": true
+   }
+  },
+  "popular_search_related_keywords_connection": {
+   "edges": [
+    {
+     "node": {
+      "display_name": null,
+      "query_text": "пинг понг шоу бангкок",
+      "__typename": "PolarisPopularSearchRelatedKeyword"
+     },
+     "cursor": "0"
+    },
+    {
+     "node": {
+      "display_name": null,
+      "query_text": "что такое пинг понг шоу в таиланде",
+      "__typename": "PolarisPopularSearchRelatedKeyword"
+     },
+     "cursor": "1"
+    },
+    {
+     "node": {
+      "display_name": null,
+      "query_text": "пинг понг шоу паттайя",
+      "__typename": "PolarisPopularSearchRelatedKeyword"
+     },
+     "cursor": "2"
+    }
+   ],
+   "page_info": {
+    "end_cursor": "9",
+    "has_next_page": true
+   }
+  }
+ },
+ "extensions": {
+  "server_metadata": {
+   "request_start_time_ms": 1796916361167,
+   "time_at_flush_ms": 1796916361829
+  },
+  "is_final": true
+ }
+}

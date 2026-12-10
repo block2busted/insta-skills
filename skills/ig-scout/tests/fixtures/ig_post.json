@@ -1,0 +1,112 @@
+{
+ "data": {
+  "xig_polaris_media": {
+   "__typename": "XIGPolarisVideoMedia",
+   "pk": "4009067373918221081",
+   "code": "DejEYkfAPMZ",
+   "if_not_gated_logged_out": {
+    "__typename": "XIGPolarisVideoMedia",
+    "user": {
+     "username": "stellan.lab",
+     "pk": "32617421928",
+     "full_name": "Stellan",
+     "polaris_ordered_timeline_connection": {
+      "edges": [
+       {
+        "node": {
+         "code": "DgCVQJnNrVx",
+         "product_type": "clips"
+        }
+       },
+       {
+        "node": {
+         "code": "DeycEHBgwUR",
+         "product_type": "clips"
+        }
+       },
+       {
+        "node": {
+         "code": "DeoK59xAwjP",
+         "product_type": "clips"
+        }
+       }
+      ]
+     }
+    },
+    "pk": "4009067373918221081",
+    "code": "DejEYkfAPMZ",
+    "taken_at": 1792138159,
+    "media_type": 2,
+    "product_type": "clips",
+    "like_count": 28079,
+    "like_and_view_counts_disabled": false,
+    "comment_count": 219,
+    "caption": {
+     "pk": "17896835301610832",
+     "has_translation": null,
+     "text": "Почему в онлайн-играх в тебя попадают, даже когда ты находишься за стеной ?",
+     "created_at": 1792138160
+    },
+    "original_height": 1920,
+    "original_width": 1080,
+    "display_uri": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/850926631_18110811914085929_6187294067268985149_n.jpg",
+    "video_versions": [
+     {
+      "url": "https://scontent-fra5-1.cdninstagram.com/o1/v/t2/f2/m86/AQPHyoHpoCuXwgog3NGmGccf2AmAi_aEkfQUugL_LMY3jNw5gomDKkJt077Ew15YxkqrH8V1cRDWLYXfJvkNS_2Bec5oaUUtNOP1nYo.mp4",
+      "type": 101
+     }
+    ],
+    "related_topic_pills": [
+     {
+      "topic_id": "ping",
+      "topic_name": "ping"
+     },
+     {
+      "topic_id": "online-shooters",
+      "topic_name": "online shooters"
+     },
+     {
+      "topic_id": "server",
+      "topic_name": "server"
+     },
+     {
+      "topic_id": "latency",
+      "topic_name": "latency"
+     }
+    ],
+    "accessibility_caption": "Video by Stellan on October 16, 2026. May be a cartoon of radar, poster and text.",
+    "video_dash_manifest": "<?xml version=\"1.0\"?><MPD mediaPresentationDuration=\"PT80.746666S\"></MPD>"
+   },
+   "gating_ruling": null,
+   "id": "POLARIS_4009067373918221081",
+   "comments_connection": {
+    "edges": [
+     {
+      "node": {
+       "text": "Играю в пабг мобаил. Помимо пинга огромную роль играет ещё и ФПС",
+       "user": {
+        "username": "anvarshulc"
+       },
+       "comment_like_count": 0,
+       "created_at": 1796739895
+      }
+     },
+     {
+      "node": {
+       "text": "100проц",
+       "user": {
+        "username": "tvoyhod.official"
+       },
+       "comment_like_count": 0,
+       "created_at": 1796721207
+      }
+     }
+    ],
+    "page_info": {
+     "end_cursor": "{\"is_server_cursor_inverse\":true,\"server_cursor\":\"AQHT8XTeKvR8rXQuQB830_tNB5QcUd_3fHeRjgwKQh8xXkbcv2q3Dah9Yyc1bs8ujhmRXR37QraTnA_4YAvx5nVCjg\"}",
+     "has_next_page": true
+    }
+   }
+  }
+ }
+}

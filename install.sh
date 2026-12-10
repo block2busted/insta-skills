@@ -67,5 +67,6 @@ python3 "$HERE/tests/test_edit.py" | tail -1
 python3 "$HERE/tests/test_vault.py" | tail -1
 echo
 echo "Готово. Работа с блогом: cd \"$BLOG\" && claude"
-echo "Скиллы: /blog:ig-reel, /blog:ig-edit, /blog:ig-vault ... или просто задачей словами."
+echo "Скиллы: /blog:ig-reel, /blog:ig-edit, /blog:ig-vault, /blog:ig-scout ... или просто задачей словами."
 echo "Для монтажа один раз: bash \"$HERE/skills/ig-edit/setup_mac.sh\""
+echo "Для поиска референсов один раз: bash \"$HERE/skills/ig-scout/setup.sh\" (нужен прокси)"

@@ -1,0 +1,95 @@
+{
+ "data": {
+  "xig_user_by_username": {
+   "pk": "32617421928",
+   "polaris_clips_connection": {
+    "edges": [
+     {
+      "node": {
+       "__typename": "XIGPolarisVideoMedia",
+       "__isXIGPolarisMedia": "XIGPolarisVideoMedia",
+       "id": "POLARIS_4012903190017235575",
+       "pk": "4012903190017235575",
+       "user": {
+        "pk": "32617421928",
+        "user_dict": {
+         "username": null
+        }
+       },
+       "product_type": "clips",
+       "like_and_view_counts_disabled": false,
+       "comment_count": 23,
+       "like_count": 854,
+       "play_count": 49111,
+       "clips_tab_pinned_user_ids": [],
+       "code": "DewsjCnAlp3",
+       "seo_canonical_url": null,
+       "display_uri": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/851426756_18112126019085929_3556176426374293518_n.jpg"
+      },
+      "cursor": "AQHTpGJ7QxXVl5R6uwKq_6tnGMJVMGxPUiGEgRjMJRc9lvP2v9qX8buXo44Foua24Y85Ji4xwtYuxSIP7Bze6ZgYWg"
+     },
+     {
+      "node": {
+       "__typename": "XIGPolarisVideoMedia",
+       "__isXIGPolarisMedia": "XIGPolarisVideoMedia",
+       "id": "POLARIS_4012668758575648538",
+       "pk": "4012668758575648538",
+       "user": {
+        "pk": "32617421928",
+        "user_dict": {
+         "username": null
+        }
+       },
+       "product_type": "clips",
+       "like_and_view_counts_disabled": false,
+       "comment_count": 14,
+       "like_count": 2521,
+       "play_count": 84254,
+       "clips_tab_pinned_user_ids": [],
+       "code": "Dev3PnUNY8a",
+       "seo_canonical_url": null,
+       "display_uri": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/859025736_18112034546085929_4351210730386711184_n.jpg"
+      },
+      "cursor": "AQHTN9hnDP5cUsIHUufqz9JI2UX32JYlgmcqVn73-PJjFgtF020hnh5SzcXsbpQ9QYwuNU8b7ndoVwHlPetk5kTpEA"
+     },
+     {
+      "node": {
+       "__typename": "XIGPolarisVideoMedia",
+       "__isXIGPolarisMedia": "XIGPolarisVideoMedia",
+       "id": "POLARIS_4009067373918221081",
+       "pk": "4009067373918221081",
+       "user": {
+        "pk": "32617421928",
+        "user_dict": {
+         "username": null
+        }
+       },
+       "product_type": "clips",
+       "like_and_view_counts_disabled": false,
+       "comment_count": 219,
+       "like_count": 28079,
+       "play_count": 949316,
+       "clips_tab_pinned_user_ids": [],
+       "code": "DejEYkfAPMZ",
+       "seo_canonical_url": null,
+       "display_uri": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/850926631_18110811914085929_6187294067268985149_n.jpg"
+      },
+      "cursor": "AQHTORBUF7zn-ZaNmHz3L6cV0SHnvEpafCdjxEHZC2dM4EY3RNiIfLfveuiDmwURFUqsK1ZpIFPqvxvSS6GDQNatTA"
+     }
+    ],
+    "page_info": {
+     "end_cursor": "AQHTcVmnnAyxcCdhsYR1j4tfCzQwSZ0XN5ml0W3O0bY_WHjGHnhoXRKRbT1oHTk-fbGg2eb4dW-olx39avZJ-34fXw",
+     "has_next_page": true
+    }
+   },
+   "id": "17841432577867177"
+  }
+ },
+ "extensions": {
+  "server_metadata": {
+   "request_start_time_ms": 1796916476994,
+   "time_at_flush_ms": 1796916477108
+  },
+  "is_final": true
+ }
+}

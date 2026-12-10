@@ -1,0 +1,26 @@
+{
+ "data": {
+  "xig_logged_out_popular_search_media_info": {
+   "edges": [],
+   "page_info": {
+    "start_cursor": null,
+    "end_cursor": null,
+    "has_next_page": false
+   }
+  },
+  "popular_search_related_keywords_connection": {
+   "edges": [],
+   "page_info": {
+    "end_cursor": null,
+    "has_next_page": false
+   }
+  }
+ },
+ "extensions": {
+  "server_metadata": {
+   "request_start_time_ms": 1796916404478,
+   "time_at_flush_ms": 1796916404506
+  },
+  "is_final": true
+ }
+}

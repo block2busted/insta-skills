@@ -1,0 +1,128 @@
+{
+ "itemList": [
+  {
+   "id": "7715832213228490017",
+   "desc": "2 планки по 8 ГБ быстрее, чем 1 на 16 ГБ 🤯 Памяти одинаково — 16 ГБ. Но в Cyberpunk со второй планкой FPS вырос со 102 до 120, а просадки — с 54 до 86 (пример одного теста). Всё дело в «полосах»: с одной планкой у процессора одна дорога к памяти, с двумя — две. Это и есть двухканальный режим (Dual Channel) — пропускная способность растёт примерно с 42 до 83 ГБ/с. ⚠️ Не во всех играх: в CS2 разница почти нулевая. ⚠️ Ставь планки в правильные слоты — обычно 2-й и 4-й от процессора (проверь в инструкции к своей плате). У тебя сколько планок в компе — одна или две? Пиши в комментах 👇 Отправь другу, у которого в ПК одна планка 🚚 #оперативнаяпамять #ram #dualchannel #двухканальныйрежим #пк          ",
+   "createTime": 1796482185,
+   "author": {
+    "uniqueId": "stellan.lab"
+   },
+   "stats": {
+    "collectCount": 4,
+    "commentCount": 4,
+    "diggCount": 19,
+    "playCount": 753,
+    "shareCount": 1
+   },
+   "statsV2": {
+    "collectCount": "4",
+    "commentCount": "4",
+    "diggCount": "19",
+    "playCount": "753",
+    "repostCount": "0",
+    "shareCount": "1"
+   },
+   "video": {
+    "duration": 70,
+    "cover": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/okfSIMoIjM4e8jowSgFE3QkKQAsWEeGEynRGLD~tplv-tiktokx-origin.image"
+   },
+   "challenges": [
+    {
+     "title": "оперативнаяпамять"
+    },
+    {
+     "title": "ram"
+    },
+    {
+     "title": "dualchannel"
+    },
+    {
+     "title": "двухканальныйрежим"
+    },
+    {
+     "title": "пк"
+    }
+   ],
+   "textExtra": [
+    {
+     "hashtagName": "оперативнаяпамять"
+    },
+    {
+     "hashtagName": "ram"
+    },
+    {
+     "hashtagName": "dualchannel"
+    },
+    {
+     "hashtagName": "двухканальныйрежим"
+    },
+    {
+     "hashtagName": "пк"
+    }
+   ]
+  },
+  {
+   "id": "7712439439217167649",
+   "desc": "Почему никто не может скопировать видеокарту, даже если разобрать её до винтика? 🤔 Деталей в ней всего пара сотен, но скопировать её сложнее, чем самолёт или танк: 🏙 Чип — трёхмерный город из 76 млрд транзисторов и 10+ слоёв проводов тоньше волоса в тысячи раз 🔦 Печатает такие чипы только одна машина в мире, EUV-литограф: размером с автобус, весит 180 тонн, внутри плазма 220 000° 🚆 А почти весь ИИ работает на CUDA от NVIDIA, и уйти с неё так же сложно, как сменить ширину железнодорожной колеи Чертёж, машина и экосистема — вот почему копии нет 💀 💬 Как думаешь, какая страна первой повторит такую машину? Пиши в комменты 👇 #видеокарта #nvidia #чипы #процессор #технологии    ",
+   "createTime": 1795692245,
+   "author": {
+    "uniqueId": "stellan.lab"
+   },
+   "stats": {
+    "collectCount": 4,
+    "commentCount": 0,
+    "diggCount": 16,
+    "playCount": 573,
+    "shareCount": 2
+   },
+   "statsV2": {
+    "collectCount": "4",
+    "commentCount": "0",
+    "diggCount": "16",
+    "playCount": "573",
+    "repostCount": "0",
+    "shareCount": "2"
+   },
+   "video": {
+    "duration": 103,
+    "cover": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/o86fBFaaAtDRXD2RIiFD1epSkNEECrImQABIE5~tplv-tiktokx-origin.image"
+   },
+   "challenges": [
+    {
+     "title": "видеокарта"
+    },
+    {
+     "title": "nvidia"
+    },
+    {
+     "title": "чипы"
+    },
+    {
+     "title": "процессор"
+    },
+    {
+     "title": "технологии"
+    }
+   ],
+   "textExtra": [
+    {
+     "hashtagName": "видеокарта"
+    },
+    {
+     "hashtagName": "nvidia"
+    },
+    {
+     "hashtagName": "чипы"
+    },
+    {
+     "hashtagName": "процессор"
+    },
+    {
+     "hashtagName": "технологии"
+    }
+   ]
+  }
+ ],
+ "hasMorePrevious": false,
+ "statusCode": 0
+}

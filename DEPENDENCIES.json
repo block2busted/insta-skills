@@ -58,6 +58,20 @@
     "installer_python_module": "huggingface_hub.snapshot_download для загрузки MLX-модели",
     "installer": "skills/ig-edit/setup_mac.sh"
   },
+  "scout_runtime": {
+    "skill": "ig-scout",
+    "python": "Python 3.11 или новее",
+    "packages": [
+      "httpx>=0.27"
+    ],
+    "test_packages": [
+      "pytest>=8"
+    ],
+    "network": "Доступ к instagram.com и tiktok.com только через HTTP-прокси (--proxy или IG_SCOUT_PROXY, по умолчанию http://127.0.0.1:10819); без прокси запросы не отправляются",
+    "installer": "skills/ig-scout/setup.sh",
+    "install_location": "~/.ig-blog/scout-venv, рабочая копия кода ~/.ig-blog/scout, команда ~/.ig-blog/bin/ig-scout, кэш ответов ~/.ig-blog/scout-cache",
+    "tests": "skills/ig-scout/tests: юнит-тесты на сохранённых ответах без сети; живые тесты только с -m live"
+  },
   "external_capabilities": [
     {
       "skills": [
@@ -85,6 +99,12 @@
         "ig-edit"
       ],
       "requires": "Mac с выполнением команд; для управления с iPhone — отдельное подключение к Mac"
+    },
+    {
+      "skills": [
+        "ig-scout"
+      ],
+      "requires": "Python 3.11+, сеть и HTTP-прокси на машине пользователя; без них скилл работает только как инструкция и разбор присланных данных"
     }
   ],
   "bundled_resources": {
