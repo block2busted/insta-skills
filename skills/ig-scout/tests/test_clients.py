@@ -40,8 +40,8 @@ def test_cli_without_proxy_fails_with_hint(capsys):
 def test_proxy_from_scout_env(monkeypatch):
     path = config_path()
     path.parent.mkdir(parents=True)
-    path.write_text("# локальная настройка\nIG_SCOUT_PROXY=http://user:pass@proxy.test:8080\n")
-    assert resolve_proxy() == "http://user:pass@proxy.test:8080"
+    path.write_text("# локальная настройка\nexport IG_SCOUT_PROXY='http://proxy.test:8080'\n")
+    assert resolve_proxy() == "http://proxy.test:8080"
     monkeypatch.setenv("IG_SCOUT_PROXY", "http://env.test:1")
     assert resolve_proxy() == "http://env.test:1"
     assert resolve_proxy("http://cli.test:2") == "http://cli.test:2"

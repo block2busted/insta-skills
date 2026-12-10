@@ -101,7 +101,7 @@ else
   fi
   if [[ -n "$PROXY_ARG" ]]; then
     if ! valid_proxy "$PROXY_ARG"; then
-      echo "Не похоже на адрес прокси: нужен формат http://хост:порт или http://user:pass@хост:порт"
+      echo "Не похоже на адрес прокси: нужен формат http://хост:порт (логин и пароль - перед хостом через @)"
       exit 1
     fi
     (umask 077 && printf '# Локальная настройка ig-scout, в репозиторий не попадает.\nIG_SCOUT_PROXY=%s\n' "$PROXY_ARG" > "$CONF")
@@ -121,7 +121,7 @@ elif [[ -z "$PROXY" ]]; then
   PROXY_OK=0
   echo "Прокси не задан: без него ig-scout не отправит ни одного запроса (ProxyRequired)."
   echo "Задайте один раз: bash $HERE/setup.sh --proxy http://127.0.0.1:PORT"
-  echo "или export IG_SCOUT_PROXY=URL (формат http://хост:порт или http://user:pass@хост:порт)."
+  echo "или export IG_SCOUT_PROXY=URL (формат http://хост:порт, логин и пароль - перед хостом через @)."
 elif "$VENV/bin/python" - "$PROXY" <<'PYCHECK'
 import socket, sys
 from urllib.parse import urlsplit

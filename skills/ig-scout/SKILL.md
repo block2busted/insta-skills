@@ -98,7 +98,8 @@ python3 -c 'import json,statistics,sys; d=json.load(open(sys.argv[1])); v=[x["vi
 
 - **Прокси обязателен.** Адрес берётся из `--proxy`, переменной
   `IG_SCOUT_PROXY` или локального файла `~/.ig-blog/scout.env` (строка
-  `IG_SCOUT_PROXY=http://127.0.0.1:PORT` или `http://user:pass@host:port`).
+  `IG_SCOUT_PROXY=http://127.0.0.1:PORT`, логин и пароль - перед хостом
+  через `@`).
   Файл пишет `setup.sh --proxy URL`, в репозиторий он не попадает. Значения по
   умолчанию нет. Не задан - инструмент не отправляет ни одного запроса
   (`ProxyRequired` с подсказкой): попроси у пользователя адрес и запусти
