@@ -1,390 +1,390 @@
 {
   "repository": "block2busted/insta-skills",
-  "source_commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+  "source_commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
   "source_files": {
     ".claude-plugin/plugin.json": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "68f5fbe965b1a5859ce50ccaa7b943d82b33b9dd9e4db09251eae69dd60c8744"
     },
     "DEPENDENCIES.json": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "7b4a509e6adf647055f1691e883e67055849f038cfbb48885637fe20b796e7cd"
     },
     "LICENSE": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c"
     },
     "PROMPTS.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
-      "sha256": "a4f89a90ab81068ac77a639b74704f8346ed64242cea4498e03c856cc6e659bd"
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
+      "sha256": "f9582820a5a30ebbb520902082045241004287f86c42d21de3e3f52a5aa7a377"
     },
     "README.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "90d2de7fa7848ac3f528706b11dc7b0ec1887c9f22731684ab5f5028f4d82c62"
     },
     "START_HERE.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "ea5aa6f60e3c43536c050d829eb728513322b25374a9017fa2390e814e26effd"
     },
     "docs/chatgpt-compatibility.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "1c1bcebf1f63d0e96948d630ca131e966d71cd74e4cae70980dfc27a3510f936"
     },
     "docs/chatgpt-connector-iphone.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "9806ce39c484adc5a2112408fe47f869c1aa1ca55148c162615a4c02483f2b47"
     },
     "docs/chatgpt-install.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "7475d0385f7518d0d80d9386e3444e6d2037ac0d98882eeb8f1b81d97bfbeb55"
     },
     "docs/plugin-updates.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "d3b7aea613dcba9316b76c64544ca5f86a5489d5e43d9827198ed8bf8ee6fd92"
     },
     "examples/caption_human.txt": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "3698be5309bea8a8ed253a138cce197eee84f395897e437ddb37fe02c6287109"
     },
     "examples/caption_slop.txt": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "2f98e0accc05faef84e47053abcfdff6049c23fa8d78eff0d22fc3a504fe4471"
     },
     "examples/captured.tsv": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "6696a002c109d4e842adba239d44ec1eaf42eb13eef47873574ae7da6a3c13f1"
     },
     "examples/hooks.txt": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "33b187f9a6f0a9a91c25902c1584364a7642b8b3ecdc69e9b78c06eb9d2c827c"
     },
     "examples/script.txt": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "14887ef97ee8b24a046ca849f5016d3da4e9be488cf890e0dfc5d5fec37e0060"
     },
     "install.sh": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "68d75a479ba2f03fbdbf3a4d589ab2452070d4685cbf477b9ec9025b719f4f4a"
     },
     "plugin.json": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "c745e466c734913779b1315a573d6443e0c9755a755eb04f209f201dd79bfc21"
     },
     "skills/ig-audit/SKILL.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "67dbe4bf290b2da6c45b60892a9047bae06a798625a7bb68c16351c52bf5476e"
     },
     "skills/ig-caption/SKILL.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "91af303dbb8a9534ee87f547e723d41f4af88096f096b7cd950206625f7bf075"
     },
     "skills/ig-caption/caption.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "033f61bbeff04bb2309171f0239e8e0f988765f56c7879febf2e1b9231b0ac30"
     },
     "skills/ig-carousel/SKILL.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "8ce03bb101f215d745e27de323e463daac8700d868f4d9f04bf1757a860f288b"
     },
     "skills/ig-comment/SKILL.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "52ebebda1c85d3da122de47cef85fa860541d7a60192da88a91953f369cd76f3"
     },
     "skills/ig-dm/SKILL.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "e6ff0236345def1ec493885351137eabb99aee6470715885e4243d506a15eaae"
     },
     "skills/ig-edit/SKILL.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "d12cc8cfbed395e3522d9e9833cf89c953ed01ce0119da354f7593e8a5df73db"
     },
     "skills/ig-edit/reel_edit.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "2a73e8918553e867b135c01f8c832a273771790ee25a583691f39fdcca8bc2e1"
     },
     "skills/ig-edit/setup_mac.sh": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "aaf8baca77161bb77e3340087175393dcf0fa877977d81c0afa73b5f73ac7fe0"
     },
     "skills/ig-human/SKILL.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "3914c828779439f8bc08ff16f2126083e0cd50f582c2f824cd8175f4d20e2ee4"
     },
     "skills/ig-human/detect.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "2cb43b07a64ceb8058076e23743848244475ae5ee3cd15290b8f24f0b3fd11f4"
     },
     "skills/ig-human/humanize.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "4ffe5edd59144d40eb8f219945d845be6368bdb56de184141b58627fba953d52"
     },
     "skills/ig-human/slop.json": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "e26bc87290cdea822cce18f909267342ff7a6f64e53592ae15c1bee3066ee315"
     },
     "skills/ig-plan/SKILL.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "05b7821402f962a715d682cb5ce9efeb349d9d386e6f3837df0b34b5a57e0cf9"
     },
     "skills/ig-profile/SKILL.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "4c818469852c1036bf0059362f11151963ebde13c4e26c02515a46e7025331c7"
     },
     "skills/ig-profile/rubric.json": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "cb6a8acab35027ed57ab53ac4dac6db8747e2a2f69df208f696ca8ce20210a19"
     },
     "skills/ig-reel/SKILL.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "b96b88fd6eddad805c4d3181951f2eb57bc1df89fef980c16855d4a4d5b8df0e"
     },
     "skills/ig-reel/beats.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "3b6daa890063b68da704f83e3c7574e48681801088265f9ca9d4a63c2f687906"
     },
     "skills/ig-reel/hooks.json": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "a7a58027467086c1f272ada67ba712a2601fb550c93c23ea73cdc399d4270e06"
     },
     "skills/ig-reel/hookscore.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "b5e422c99d9b81bed162c2c84e188f5cf56a2df3568c02ef97ecb007882ee140"
     },
     "skills/ig-reply/SKILL.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "9cc92c52a4e5050ff14993a4defd6a38a3ff5fc7d0744f201d7ba93f3a1eed94"
     },
     "skills/ig-repurpose/SKILL.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "79acefb09e760cc2af285d8d9175fce44eb87e17f391c348502ceaa0ebd807d8"
     },
     "skills/ig-scout/SKILL.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
-      "sha256": "7e5847267905124227ac50e39371f6c2c17ae7bdfbdad2e77f87ae9ada8e62d7"
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
+      "sha256": "6b9be9d3a0792c4b1451464365f2a8463987f881508a2fb80fc3b5cafc1e284d"
     },
     "skills/ig-scout/pyproject.toml": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "184eb92277de7a9a25967861fdb46823c0608c71602788da856b4bacb20e1f04"
     },
     "skills/ig-scout/setup.sh": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "91cf6083eb830b550830e8e09e129a05e0982466faaf0f177fa8da8e72f5b9a2"
     },
     "skills/ig-scout/src/ig_scout/__init__.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "91447944015cec709e8aa7655f7e9d64e1e4508e7023a57fe3746911c0fc6fed"
     },
     "skills/ig-scout/src/ig_scout/cli.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "9ca8cf451d037e81d9d2be432f290847faa8efff264a9ec13d7571146d742d0b"
     },
     "skills/ig-scout/src/ig_scout/errors.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "86e585b69d32df106dba07188a4d9381098d996a3febf18f654de26a689f22cf"
     },
     "skills/ig-scout/src/ig_scout/http.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "982645b42624853814cd0d8f9463e04db84cee92c44161ab93f703c09aca0f72"
     },
     "skills/ig-scout/src/ig_scout/instagram.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "2eb2b8544938c547cd35e0f73fce568fd9e1157cc6e6dfa08054f466f668b74f"
     },
     "skills/ig-scout/src/ig_scout/models.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "5ace73532a20e49c2429496d73fe4761297f211225313526dd46c9ec472de553"
     },
     "skills/ig-scout/src/ig_scout/tiktok.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "cf68bffbe76cdda823e04e590364ba22bcadbdba604fbdf979645d70dfda5637"
     },
     "skills/ig-scout/tests/conftest.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "cb9d2065abc430bbfe488d018c2cc629cff33722cf90ce3bbf02f0c5e0e4b993"
     },
     "skills/ig-scout/tests/fixtures/ig_popular.json": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "2bafe85bab12a0bf6da5cd277aa70d501121b9ab2f67e95cd2fad7df08a31c2a"
     },
     "skills/ig-scout/tests/fixtures/ig_popular_empty.json": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "d48dde8bf98b3c123eedd4d5e205031e1eafb32fbeee4a81766b8864e15e9a09"
     },
     "skills/ig-scout/tests/fixtures/ig_post.json": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "d2288d59b2d42e10a04a14d2059c7259893527caf76c4a541c62ea1f18768065"
     },
     "skills/ig-scout/tests/fixtures/ig_post_gated.json": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "35352d54ee544062ab395035e394aff83357a7a139796fb67432ebeea8c3289a"
     },
     "skills/ig-scout/tests/fixtures/ig_profile_reels.html": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "72c6625653f54e0d091f498cfd5f14c8e359e3cf45b7fed7e5914b83e1a645cd"
     },
     "skills/ig-scout/tests/fixtures/ig_reels_page.json": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "d5c953f12ced65a6dd9f003f97b71c3651b096a19e7693ffc178b1b751086e6f"
     },
     "skills/ig-scout/tests/fixtures/tt_creator_items.json": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "eba3ef5617aeba8e05ee002c6fcf8697b86632057757c2d8738f51f1a31d7e4d"
     },
     "skills/ig-scout/tests/fixtures/tt_user.html": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "edaff4fe41d8ff9e5e8152fadb83196331df78f99b4de69240d35a1b7a98c6a8"
     },
     "skills/ig-scout/tests/test_clients.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "64c766154a459b0f2b31edca523fd90f90a60e1dfa65b9efdf28e326a0f9fb6b"
     },
     "skills/ig-scout/tests/test_instagram_parse.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "6243ca1cc96c6cdee27a2c20abc671180e1c1d21bfcf68fe0a8f0bbb8b72963c"
     },
     "skills/ig-scout/tests/test_live.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "32149ec72234f790444520cdf1dbe7cfaf93cac711bade7975261db9d5e92b33"
     },
     "skills/ig-scout/tests/test_tiktok_parse.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "a5f84a19eb4d9a3784c412957e0cb5b5d32d4a757d58a277d0a2e73c7a526332"
     },
     "skills/ig-story/SKILL.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "f8aeadd42543f8df81a90b532e111bd32efc4532ba16b141ce96ed4d448fe3b4"
     },
     "skills/ig-vault/SKILL.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "c3d51b8d1bbea2f95b7c0b73b42c64190fd16281e93408f908d882411e6bf8b6"
     },
     "skills/ig-vault/templates/_ig-vault.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "9bd1a898ffcff9964a224a2ed77f965d960adffa9830d03dbbab67dd534d4d2e"
     },
     "skills/ig-vault/templates/Ролики (Dataview).md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "2751b47bf65a8cd446a04a7f3e53b31f42d0da8d68332c9ffe6302599b550323"
     },
     "skills/ig-vault/vault_note.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "1e2673f27b0c0d8b3f5bf6be893b2a7428f8ffe4ea32113d300254b01e5c4f18"
     },
     "skills/ig-viral/SKILL.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
-      "sha256": "88875edb94956e75add54888553a1094322e73ed38dd8004cbcb209e4b5a3597"
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
+      "sha256": "e30f85b29a22f9fb74e85294348de2129b59fea7954e6c44c30b15d775adca90"
     },
     "skills/ig-viral/hooks.json": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "a7a58027467086c1f272ada67ba712a2601fb550c93c23ea73cdc399d4270e06"
     },
     "skills/ig-viral/hookscore.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "b5e422c99d9b81bed162c2c84e188f5cf56a2df3568c02ef97ecb007882ee140"
     },
     "skills/ig-viral/swipe.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "a1d820b34273c1ab7a122f3c35e324043a3f05be7c2fb92b07116858c7ee5e73"
     },
     "templates/CLAUDE.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "42dfa5220af07872fec846742d7a0f4196a3e8dc0313f7093f36a9dba70aad3e"
     },
     "templates/voice.md": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "a6fd5d3cea948a18fb044a91ebdef5a31986c1865ef78a93f9ed1b4cd293ae76"
     },
     "tests/make_edit_fixture.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "598368871074c7c0b54eedb864ec2e3107e7459cab7f1d90854fd3ea6f548c49"
     },
     "tests/run_tests.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "49535d9fab482ec1863691c84b22c3ca97c6780b71676dd0079c4d87c79afc8f"
     },
     "tests/test_edit.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "f0575429e94a352fb07138bd022cb400e7db2076c1c0305a7913582d942dbf72"
     },
     "tests/test_vault.py": {
       "kind": "git",
-      "commit": "ad57d10cacd147dc5a1f6ae4835f6914eaf03d33",
+      "commit": "829bdda6093496cdd6188ede28943d8bfc918d61",
       "sha256": "c982fc4b0fe5f06acda357d5f981de928108fb91fcfa5b68362909af3ec08f01"
     }
   },
@@ -392,7 +392,7 @@
     ".claude-plugin/plugin.json": "68f5fbe965b1a5859ce50ccaa7b943d82b33b9dd9e4db09251eae69dd60c8744",
     "DEPENDENCIES.json": "7b4a509e6adf647055f1691e883e67055849f038cfbb48885637fe20b796e7cd",
     "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
-    "PROMPTS.md": "a4f89a90ab81068ac77a639b74704f8346ed64242cea4498e03c856cc6e659bd",
+    "PROMPTS.md": "f9582820a5a30ebbb520902082045241004287f86c42d21de3e3f52a5aa7a377",
     "README.md": "90d2de7fa7848ac3f528706b11dc7b0ec1887c9f22731684ab5f5028f4d82c62",
     "START_HERE.md": "ea5aa6f60e3c43536c050d829eb728513322b25374a9017fa2390e814e26effd",
     "docs/chatgpt-compatibility.md": "1c1bcebf1f63d0e96948d630ca131e966d71cd74e4cae70980dfc27a3510f936",
@@ -428,7 +428,7 @@
     "skills/ig-reel/hookscore.py": "b5e422c99d9b81bed162c2c84e188f5cf56a2df3568c02ef97ecb007882ee140",
     "skills/ig-reply/SKILL.md": "9cc92c52a4e5050ff14993a4defd6a38a3ff5fc7d0744f201d7ba93f3a1eed94",
     "skills/ig-repurpose/SKILL.md": "79acefb09e760cc2af285d8d9175fce44eb87e17f391c348502ceaa0ebd807d8",
-    "skills/ig-scout/SKILL.md": "7e5847267905124227ac50e39371f6c2c17ae7bdfbdad2e77f87ae9ada8e62d7",
+    "skills/ig-scout/SKILL.md": "6b9be9d3a0792c4b1451464365f2a8463987f881508a2fb80fc3b5cafc1e284d",
     "skills/ig-scout/pyproject.toml": "184eb92277de7a9a25967861fdb46823c0608c71602788da856b4bacb20e1f04",
     "skills/ig-scout/setup.sh": "91cf6083eb830b550830e8e09e129a05e0982466faaf0f177fa8da8e72f5b9a2",
     "skills/ig-scout/src/ig_scout/__init__.py": "91447944015cec709e8aa7655f7e9d64e1e4508e7023a57fe3746911c0fc6fed",
@@ -456,7 +456,7 @@
     "skills/ig-vault/templates/_ig-vault.md": "9bd1a898ffcff9964a224a2ed77f965d960adffa9830d03dbbab67dd534d4d2e",
     "skills/ig-vault/templates/Ролики (Dataview).md": "2751b47bf65a8cd446a04a7f3e53b31f42d0da8d68332c9ffe6302599b550323",
     "skills/ig-vault/vault_note.py": "1e2673f27b0c0d8b3f5bf6be893b2a7428f8ffe4ea32113d300254b01e5c4f18",
-    "skills/ig-viral/SKILL.md": "88875edb94956e75add54888553a1094322e73ed38dd8004cbcb209e4b5a3597",
+    "skills/ig-viral/SKILL.md": "e30f85b29a22f9fb74e85294348de2129b59fea7954e6c44c30b15d775adca90",
     "skills/ig-viral/hooks.json": "a7a58027467086c1f272ada67ba712a2601fb550c93c23ea73cdc399d4270e06",
     "skills/ig-viral/hookscore.py": "b5e422c99d9b81bed162c2c84e188f5cf56a2df3568c02ef97ecb007882ee140",
     "skills/ig-viral/swipe.py": "a1d820b34273c1ab7a122f3c35e324043a3f05be7c2fb92b07116858c7ee5e73",
@@ -495,7 +495,7 @@
     ".claude-plugin/plugin.json": "68f5fbe965b1a5859ce50ccaa7b943d82b33b9dd9e4db09251eae69dd60c8744",
     "DEPENDENCIES.json": "7b4a509e6adf647055f1691e883e67055849f038cfbb48885637fe20b796e7cd",
     "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
-    "PROMPTS.md": "a4f89a90ab81068ac77a639b74704f8346ed64242cea4498e03c856cc6e659bd",
+    "PROMPTS.md": "f9582820a5a30ebbb520902082045241004287f86c42d21de3e3f52a5aa7a377",
     "README.md": "90d2de7fa7848ac3f528706b11dc7b0ec1887c9f22731684ab5f5028f4d82c62",
     "START_HERE.md": "ea5aa6f60e3c43536c050d829eb728513322b25374a9017fa2390e814e26effd",
     "docs/chatgpt-compatibility.md": "1c1bcebf1f63d0e96948d630ca131e966d71cd74e4cae70980dfc27a3510f936",
@@ -531,7 +531,7 @@
     "skills/ig-reel/hookscore.py": "b5e422c99d9b81bed162c2c84e188f5cf56a2df3568c02ef97ecb007882ee140",
     "skills/ig-reply/SKILL.md": "9cc92c52a4e5050ff14993a4defd6a38a3ff5fc7d0744f201d7ba93f3a1eed94",
     "skills/ig-repurpose/SKILL.md": "79acefb09e760cc2af285d8d9175fce44eb87e17f391c348502ceaa0ebd807d8",
-    "skills/ig-scout/SKILL.md": "7e5847267905124227ac50e39371f6c2c17ae7bdfbdad2e77f87ae9ada8e62d7",
+    "skills/ig-scout/SKILL.md": "6b9be9d3a0792c4b1451464365f2a8463987f881508a2fb80fc3b5cafc1e284d",
     "skills/ig-scout/pyproject.toml": "184eb92277de7a9a25967861fdb46823c0608c71602788da856b4bacb20e1f04",
     "skills/ig-scout/setup.sh": "91cf6083eb830b550830e8e09e129a05e0982466faaf0f177fa8da8e72f5b9a2",
     "skills/ig-scout/src/ig_scout/__init__.py": "91447944015cec709e8aa7655f7e9d64e1e4508e7023a57fe3746911c0fc6fed",
@@ -559,7 +559,7 @@
     "skills/ig-vault/templates/_ig-vault.md": "9bd1a898ffcff9964a224a2ed77f965d960adffa9830d03dbbab67dd534d4d2e",
     "skills/ig-vault/templates/Ролики (Dataview).md": "2751b47bf65a8cd446a04a7f3e53b31f42d0da8d68332c9ffe6302599b550323",
     "skills/ig-vault/vault_note.py": "1e2673f27b0c0d8b3f5bf6be893b2a7428f8ffe4ea32113d300254b01e5c4f18",
-    "skills/ig-viral/SKILL.md": "88875edb94956e75add54888553a1094322e73ed38dd8004cbcb209e4b5a3597",
+    "skills/ig-viral/SKILL.md": "e30f85b29a22f9fb74e85294348de2129b59fea7954e6c44c30b15d775adca90",
     "skills/ig-viral/hooks.json": "a7a58027467086c1f272ada67ba712a2601fb550c93c23ea73cdc399d4270e06",
     "skills/ig-viral/hookscore.py": "b5e422c99d9b81bed162c2c84e188f5cf56a2df3568c02ef97ecb007882ee140",
     "skills/ig-viral/swipe.py": "a1d820b34273c1ab7a122f3c35e324043a3f05be7c2fb92b07116858c7ee5e73",
@@ -574,7 +574,7 @@
     ".claude-plugin/plugin.json": "68f5fbe965b1a5859ce50ccaa7b943d82b33b9dd9e4db09251eae69dd60c8744",
     "DEPENDENCIES.json": "7b4a509e6adf647055f1691e883e67055849f038cfbb48885637fe20b796e7cd",
     "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
-    "PROMPTS.md": "a4f89a90ab81068ac77a639b74704f8346ed64242cea4498e03c856cc6e659bd",
+    "PROMPTS.md": "f9582820a5a30ebbb520902082045241004287f86c42d21de3e3f52a5aa7a377",
     "README.md": "90d2de7fa7848ac3f528706b11dc7b0ec1887c9f22731684ab5f5028f4d82c62",
     "START_HERE.md": "ea5aa6f60e3c43536c050d829eb728513322b25374a9017fa2390e814e26effd",
     "docs/chatgpt-compatibility.md": "1c1bcebf1f63d0e96948d630ca131e966d71cd74e4cae70980dfc27a3510f936",
@@ -610,7 +610,7 @@
     "skills/ig-reel/hookscore.py": "b5e422c99d9b81bed162c2c84e188f5cf56a2df3568c02ef97ecb007882ee140",
     "skills/ig-reply/SKILL.md": "9cc92c52a4e5050ff14993a4defd6a38a3ff5fc7d0744f201d7ba93f3a1eed94",
     "skills/ig-repurpose/SKILL.md": "79acefb09e760cc2af285d8d9175fce44eb87e17f391c348502ceaa0ebd807d8",
-    "skills/ig-scout/SKILL.md": "7e5847267905124227ac50e39371f6c2c17ae7bdfbdad2e77f87ae9ada8e62d7",
+    "skills/ig-scout/SKILL.md": "6b9be9d3a0792c4b1451464365f2a8463987f881508a2fb80fc3b5cafc1e284d",
     "skills/ig-scout/pyproject.toml": "184eb92277de7a9a25967861fdb46823c0608c71602788da856b4bacb20e1f04",
     "skills/ig-scout/setup.sh": "91cf6083eb830b550830e8e09e129a05e0982466faaf0f177fa8da8e72f5b9a2",
     "skills/ig-scout/src/ig_scout/__init__.py": "91447944015cec709e8aa7655f7e9d64e1e4508e7023a57fe3746911c0fc6fed",
@@ -638,7 +638,7 @@
     "skills/ig-vault/templates/_ig-vault.md": "9bd1a898ffcff9964a224a2ed77f965d960adffa9830d03dbbab67dd534d4d2e",
     "skills/ig-vault/templates/Ролики (Dataview).md": "2751b47bf65a8cd446a04a7f3e53b31f42d0da8d68332c9ffe6302599b550323",
     "skills/ig-vault/vault_note.py": "1e2673f27b0c0d8b3f5bf6be893b2a7428f8ffe4ea32113d300254b01e5c4f18",
-    "skills/ig-viral/SKILL.md": "88875edb94956e75add54888553a1094322e73ed38dd8004cbcb209e4b5a3597",
+    "skills/ig-viral/SKILL.md": "e30f85b29a22f9fb74e85294348de2129b59fea7954e6c44c30b15d775adca90",
     "skills/ig-viral/hooks.json": "a7a58027467086c1f272ada67ba712a2601fb550c93c23ea73cdc399d4270e06",
     "skills/ig-viral/hookscore.py": "b5e422c99d9b81bed162c2c84e188f5cf56a2df3568c02ef97ecb007882ee140",
     "skills/ig-viral/swipe.py": "a1d820b34273c1ab7a122f3c35e324043a3f05be7c2fb92b07116858c7ee5e73",
