@@ -9,6 +9,7 @@
       "ig-human/detect.py",
       "ig-reel/beats.py",
       "ig-reel/hookscore.py",
+      "ig-script/scan.py",
       "ig-viral/swipe.py",
       "ig-viral/hookscore.py",
       "ig-vault/vault_note.py"

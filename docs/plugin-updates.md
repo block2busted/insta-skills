@@ -42,7 +42,7 @@ PYTHONDONTWRITEBYTECODE=1 /tmp/insta-plugin-builder/bin/python \
 
 ## Проверка распакованного пакета
 
-Существующие тесты запускаются отдельным шагом. Каждый из четырёх запусков должен завершиться кодом 0 до загрузки обновления. Юнит-тестам `ig-scout` нужны `httpx` и `pytest` в окружении сборки; сеть они не используют.
+Существующие тесты запускаются отдельным шагом. Каждый из пяти запусков должен завершиться кодом 0 до загрузки обновления. Юнит-тестам `ig-scout` нужны `httpx` и `pytest` в окружении сборки; сеть они не используют.
 
 ```bash
 plugin_verify_dir="$(mktemp -d)"
@@ -53,6 +53,8 @@ PYTHONDONTWRITEBYTECODE=1 /tmp/insta-plugin-builder/bin/python \
   "$plugin_verify_dir/blog/tests/test_edit.py"
 PYTHONDONTWRITEBYTECODE=1 /tmp/insta-plugin-builder/bin/python \
   "$plugin_verify_dir/blog/tests/test_vault.py"
+PYTHONDONTWRITEBYTECODE=1 /tmp/insta-plugin-builder/bin/python \
+  "$plugin_verify_dir/blog/tests/test_script.py"
 /tmp/insta-plugin-builder/bin/python -m pip install "httpx>=0.27" "pytest>=8"
 (cd "$plugin_verify_dir/blog/skills/ig-scout" && PYTHONDONTWRITEBYTECODE=1 \
   /tmp/insta-plugin-builder/bin/python -m pytest -q -p no:cacheprovider)

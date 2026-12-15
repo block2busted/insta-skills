@@ -16,13 +16,24 @@ detect.py - панель из пяти проверок: насколько че
 Отличия от английского оригинала:
   - слова считаются по кириллице (оригинальная регулярка видела только латиницу
     и на русском тексте выдавала «слишком коротко» на всё);
-  - в VOICE вместо английских сокращений (don't, it's) - разговорные маркеры:
-    частицы «ну», «же», «ведь», «типа», «кстати» и скобочки-смайлы «)))»;
   - в FINGERPRINT длинное тире весит меньше: в русском это законный знак, а не
     только примета модели. В режиме --typography literary тире и «ёлочки» не
     штрафуются вовсе.
 
-Каждая проверка - ЧЕЛОВЕЧНОСТЬ от 0 до 100. Больше - лучше.
+Калибровка на русских текстах (сценарии научпоп-роликов со слепой оценкой
+редактора). Первая версия награждала частицы «же/вот/ну», плотность «ты»,
+цифры и разброс длины предложений - и ставила выше всех рваные тексты и
+тексты, которые редактор поставил последними. Поэтому сейчас:
+  - РИТМ штрафует и ровный текст, и телеграф из обрывков в 1-3 слова;
+  - КОНКРЕТИКА считает числа и словами («сто сорок четыре») и не просит
+    больше одной-двух деталей на 100 слов;
+  - ГОЛОС не растёт от частиц и местоимений: он падает от примет машинного
+    текста (финал-итог, нагнетание, вопрос-самоответ, цепочки обрывков,
+    «же» через строку, фальшиво-разговорное).
+
+Каждая проверка - ЧЕЛОВЕЧНОСТЬ от 0 до 100. Больше - лучше. Балл справочный:
+не подгоняйте под него текст (цифры, частицы, «ты», обрывки ради балла
+делают текст хуже). Смотрите на найденные места.
 
 Запуск
   python3 detect.py draft.txt
@@ -52,11 +63,20 @@ PRONOUNS = re.compile(
     r"\b(?:я|меня|мне|мной|мой|моя|моё|мое|мои|моего|моей|моих|мы|нас|нам|нами|наш|наша"
     r"|наше|наши|ты|тебя|тебе|тобой|твой|твоя|твоё|твое|твои|вы|вас|вам|вами|ваш|ваша"
     r"|ваше|ваши)\b", re.IGNORECASE)
+# Разговорные маркеры не награждаются: их легко накрутить, и накрученный текст
+# звучит фальшиво. Плотность выше нормы - примета «фальшиво-разговорного».
 COLLOQUIAL = re.compile(
     r"\b(?:ну|вот|же|ж|ведь|типа|короче|кстати|блин|прям|прямо|реально|вообще|честно"
     r"|капец|ваще|щас|чё|че|норм|ок|окей|ага|ой|ох|эх|походу|вроде|наверно|мда|хах"
     r"|хаха|лол|имхо|кароч|чуть-чуть|по-моему)\b", re.IGNORECASE)
 SMILEY = re.compile(r"(?<![(\d])\)+")
+SENT_ALL_RE = re.compile(r"[^.!?…\n]+[.!?…]*")
+NUM_WORDS = re.compile(
+    r"\b(?:десят|одиннадцат|двенадцат|тринадцат|четырнадцат|пятнадцат|шестнадцат|семнадцат"
+    r"|восемнадцат|девятнадцат|двадцат|тридцат|сорок|пятьдесят|пятидесят|шестьдесят|шестидесят"
+    r"|семьдесят|семидесят|восемьдесят|восьмидесят|девяност|сто|ста|сотн|двест|двухсот|трист"
+    r"|трёхсот|четырест|пятьсот|пятисот|шестьсот|семьсот|восемьсот|девятьсот|тысяч|миллион|миллиард"
+    r"|половин|треть|четверт)[а-яё]*\b", re.IGNORECASE)
 
 
 def clamp(n):
@@ -88,26 +108,53 @@ def proper_names(text):
     return found
 
 
+def all_sentences(text):
+    """Все предложения, включая обрывки в одно-два слова («Сработало.»)."""
+    return [s.strip() for s in SENT_ALL_RE.findall(text) if WORD_RE.search(s)]
+
+
 def check_burstiness(text):
-    """Люди сильно меняют длину предложений. Модели пишут ровно."""
-    lens = [len(s.split()) for s in sentences(text)]
+    """Два машинных ритма: все предложения одной длины - и телеграф из обрывков.
+
+    Первая версия мерила только разброс длины и не видела обрывков в 1-2 слова,
+    поэтому рваный текст («Экран молчит. Сработало. 8 на экране.») получал
+    высокий балл. Нормальный разброс - 0.30+. Телеграф - когда обрывков в 1-3
+    слова больше 15 % и при этом медиана предложения короче 6 слов: отдельные
+    «Вообще.» и «Не стала.» в живом посте - норма, текст из одних обрывков - нет.
+    """
+    lens = [len(words(s)) for s in all_sentences(text)]
     if len(lens) < 4:
         return 50.0, "слишком коротко, чтобы судить"
     mean = statistics.mean(lens)
     cv = statistics.pstdev(lens) / mean if mean else 0
-    return scale(cv, human=0.70, machine=0.22), \
-        f"разброс {cv:.2f} по {len(lens)} предложениям (норма 0.55+)"
+    short = sum(1 for n in lens if n <= 3)
+    share = short / len(lens)
+    med = statistics.median(lens)
+    flat = scale(cv, human=0.30, machine=0.12)
+    choppy = scale(med, human=6.5, machine=4.0) if share > 0.15 else 100.0
+    detail = (f"разброс {cv:.2f}, медиана {med:g} слов, обрывков в 1-3 слова {short} из {len(lens)} "
+              f"({share:.0%}); норма: разброс 0.30+, медиана 6+ слов")
+    if choppy < flat:
+        detail += " - телеграф: склейте обрывки в мысли"
+    elif flat < 100:
+        detail += " - ровно: одну мысль разверните, другую скажите короче (не дробите на обрывки)"
+    return min(flat, choppy), detail
 
 
 def check_specificity(text):
-    """Числа, имена, названия. Штампы абстрактны."""
+    """Числа (цифрами и словами), имена, названия. Штампы абстрактны.
+
+    Цель - не ноль конкретики, а не «больше цифр»: в слепой оценке тексты с
+    числом ради эрудиции шли ниже. Поэтому норма - 1.5 детали на 100 слов,
+    дальше балл не растёт.
+    """
     w = words(text)
     if len(w) < 25:
         return 50.0, "слишком коротко, чтобы судить"
-    hits = len(NUMBERS.findall(text)) + len(proper_names(text))
+    hits = len(NUMBERS.findall(text)) + len(NUM_WORDS.findall(text)) + len(proper_names(text))
     density = hits * 100 / len(w)
-    return scale(density, human=6.0, machine=0.5), \
-        f"{hits} маркеров конкретики, {density:.1f} на 100 слов (норма 4+)"
+    return scale(density, human=1.5, machine=0.2), \
+        f"{hits} маркеров конкретики, {density:.1f} на 100 слов (норма 1.5+; больше не нужно)"
 
 
 def check_slop(text, lex):
@@ -115,7 +162,7 @@ def check_slop(text, lex):
     w = words(text)
     if not w:
         return 50.0, "пусто"
-    hits, found = 0, []
+    hits, found, maybe = 0.0, [], []
     scratch = text
     # Длинные записи первыми и с вымарыванием найденного, чтобы «важно отметить, что»
     # не считалось ещё раз как «важно отметить,».
@@ -123,13 +170,20 @@ def check_slop(text, lex):
         pattern, _ = compile_entry(entry)
         n = len(pattern.findall(scratch))
         if n:
-            hits += n
-            found.append(entry["find"])
+            # «auto»: false - слово бывает нормальным («идеальный газ»): полвеса.
+            if entry.get("auto", True):
+                hits += n
+                found.append(entry["find"])
+            else:
+                hits += n * 0.5
+                maybe.append(entry["find"])
             scratch = pattern.sub(" \x00 ", scratch)
     density = hits * 100 / len(w)
-    detail = f"{hits} штампов, {density:.1f} на 100 слов"
+    detail = f"{hits:g} штампов, {density:.1f} на 100 слов"
     if found:
         detail += " (" + ", ".join(sorted(found)[:4]) + (", ..." if len(found) > 4 else "") + ")"
+    if maybe:
+        detail += "; под вопросом, перечитайте: " + ", ".join(sorted(maybe)[:4])
     return scale(density, human=0.0, machine=4.0), detail
 
 
@@ -151,41 +205,61 @@ def check_fingerprint(text, typography):
     return scale(per1k, human=0.0, machine=12.0), detail
 
 
+def structure_hits(text, lex):
+    """[(id, count)] структурных примет с учётом min_count."""
+    out = []
+    for s in lex["structures"]:
+        try:
+            n = len(re.compile(s["regex"], re.MULTILINE).findall(text))
+        except re.error:
+            continue
+        if n >= s.get("min_count", 1):
+            out.append((s["id"], n if s.get("min_count", 1) == 1 else 1))
+    return out
+
+
 def check_voice(text, lex):
-    """Разговорность, лицо, и формы, в которые модели скатываются по умолчанию."""
+    """Машинные формы речи: финал-итог, нагнетание, вопрос-самоответ, обрывки,
+    «же» через строку, фальшиво-разговорное, «это не просто X».
+
+    Частицы («ну», «же», «вот») и местоимения больше не награждаются и не
+    штрафуются: первая версия поднимала за них балл, и правка под балл делала
+    текст фальшивым. Их плотность печатается справочно.
+    """
     w = words(text)
     if len(w) < 25:
         return 50.0, "слишком коротко, чтобы судить"
     per100 = 100 / len(w)
     colloquial = (len(COLLOQUIAL.findall(text)) + len(SMILEY.findall(text))) * per100
     person = len(PRONOUNS.findall(text)) * per100
-    tells, names = 0, []
-    for s in lex["structures"]:
-        try:
-            n = len(re.compile(s["regex"], re.MULTILINE).findall(text))
-        except re.error:
-            continue
-        if n:
-            tells += n
-            names.append(s["id"])
+    found = structure_hits(text, lex)
+    tells = sum(n for _, n in found)
+    names = [i for i, _ in found]
+    score = 100 - tells * 22
     bullets = [len(b.split()) for b in re.findall(r"(?m)^\s*[-*•—]\s+(.+)$", text)]
-    uniform = len(bullets) >= 3 and statistics.pstdev(bullets) < 1.6
-    score = (scale(colloquial, human=3.0, machine=0.0) * 0.35
-             + scale(person, human=6.0, machine=1.0) * 0.35
-             + clamp(100 - tells * 22) * 0.30)
-    if uniform:
+    if len(bullets) >= 3 and statistics.pstdev(bullets) < 1.6:
         score -= 12
         names.append("uniform-bullets")
-    detail = (f"{colloquial:.1f} разговорных маркеров, {person:.1f} личных местоимений "
-              f"на 100 слов, {tells} структурных примет")
+    detail = (f"{tells} структурных примет; {colloquial:.1f} разговорных маркеров и "
+              f"{person:.1f} личных местоимений на 100 слов (справочно, балл от них не растёт)")
     if names:
-        detail += " [" + ", ".join(names[:4]) + "]"
+        detail += " [" + ", ".join(names[:5]) + "]"
     return clamp(score), detail
 
 
 CHECKS = ["BURSTINESS", "SPECIFICITY", "SLOP DENSITY", "FINGERPRINT", "VOICE"]
 LABELS = {"BURSTINESS": "РИТМ", "SPECIFICITY": "КОНКРЕТИКА", "SLOP DENSITY": "ШТАМПЫ",
           "FINGERPRINT": "ОТПЕЧАТОК", "VOICE": "ГОЛОС"}
+ADVICE = {
+    "BURSTINESS": "Если телеграф - склейте обрывки в связные мысли; если ровно - одну мысль "
+                  "разверните, другую скажите короче. Не рубите предложения пополам ради разброса.",
+    "SPECIFICITY": "Назовите одну деталь, которую читатель узнает: предмет, место, число с бытовой "
+                   "меркой. Число ради эрудиции не добавляйте.",
+    "SLOP DENSITY": "Перепишите найденные обороты своими словами; синоним-заменитель не прячьте.",
+    "FINGERPRINT": "Прогоните humanize.py: он уберёт невидимые символы и типографику.",
+    "VOICE": "Перепишите найденные приметы (humanize.py --report покажет где). Частицы и «ты» "
+             "ради балла не добавляйте.",
+}
 VERDICTS = {"PASS": "ПРОШЁЛ", "REVIEW": "ПРОВЕРИТЬ", "FLAGGED": "ПОМЕЧЕН"}
 
 
@@ -222,7 +296,9 @@ def render(results, overall, verdict, label=None, out=sys.stdout):
     print(f"  {'ЧЕЛОВЕЧНОСТЬ':<12} {bar(overall)} {overall:5.1f}   {VERDICTS[verdict]}", file=out)
     if verdict != "PASS":
         weakest = min(CHECKS, key=lambda c: results[c][0])
-        print(f"\n  Самый слабый сигнал: {LABELS[weakest]}. Начните с него.", file=out)
+        print(f"\n  Самый слабый сигнал: {LABELS[weakest]}. {ADVICE[weakest]}", file=out)
+    print("  Балл справочный. Не подгоняйте под него текст: цифры, «же», «ты» и обрывки", file=out)
+    print("  ради балла делают текст хуже. Правьте найденные места по смыслу.", file=out)
     print("", file=out)
 
 

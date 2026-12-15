@@ -17,7 +17,10 @@ humanize.py - убирает машинный отпечаток из черно
   3. СЛОВАРЬ      замена штампов из slop.json с учётом морфологии: у
                   прилагательных и глаголов меняется основа, окончание
                   сохраняется («ключевую роль» -> «основную роль»). Регистр
-                  сохраняется, ссылки не трогаются.
+                  сохраняется, ссылки не трогаются. Слова с "auto": false
+                  («идеальный», «оптимальный», «осуществлять») не меняются,
+                  а попадают в раздел «Проверь сам»: у них есть нормальное
+                  значение («идеальный газ»), и слепая замена портит смысл.
 
 ВАЖНОЕ ОТЛИЧИЕ ОТ ОРИГИНАЛА. Английская версия заменяет длинное тире на
 запятую. В русском тире - обязательный знак («Москва — столица»), и запятая на
@@ -172,11 +175,16 @@ def pass_lexical(text, lex):
     entries = sorted(lex["phrases"] + lex["words"], key=lambda e: len(e["find"]), reverse=True)
     for entry in entries:
         pattern, sub = compile_entry(entry)
-        found = pattern.findall(text)
+        found = [m.group(0) for m in pattern.finditer(text)]
         if not found:
             continue
-        hits.append({"find": entry["find"], "replace": entry["replace"] or "(удалено)",
-                     "count": len(found), "family": entry["family"]})
+        hit = {"find": entry["find"], "replace": entry["replace"] or "(удалено)",
+               "count": len(found), "family": entry["family"]}
+        if not entry.get("auto", True):
+            hit.update(auto=False, seen=sorted(set(found))[:3], why=entry.get("why", ""))
+            hits.append(hit)
+            continue
+        hits.append(hit)
         text = pattern.sub(sub, text)
     # Уборка после удалений: удалённый оборот оставляет висящую пунктуацию.
     text = re.sub(r"[ \t]{2,}", " ", text)
@@ -203,19 +211,31 @@ def scan_structures(text, lex):
             pattern = re.compile(s["regex"], re.MULTILINE)
         except re.error:
             continue
-        found = pattern.findall(text)
-        if found:
-            flags.append({"name": s["name"], "count": len(found), "fix": s["fix"]})
-    lens = [len(s.split()) for s in SENT_RE.findall(text) if len(s.split()) > 2]
+        found = [m.group(0) for m in pattern.finditer(text)]
+        if len(found) >= s.get("min_count", 1):
+            where = sorted({re.sub(r"\s+", " ", f).strip()[:60] for f in found})[:3]
+            flags.append({"name": s["name"], "count": len(found), "fix": s["fix"], "where": where})
+    lens = [len(re.findall(r"[A-Za-zА-Яа-яЁё]+", s)) for s in SENT_RE.findall(text)]
+    lens = [n for n in lens if n]
     if len(lens) >= 4:
         mean = sum(lens) / len(lens)
         var = sum((n - mean) ** 2 for n in lens) / len(lens)
         cv = (var ** 0.5) / mean if mean else 0
-        if cv < 0.35:
+        short = sum(1 for n in lens if n <= 3)
+        med = sorted(lens)[len(lens) // 2] if len(lens) % 2 else sum(sorted(lens)[len(lens) // 2 - 1:len(lens) // 2 + 1]) / 2
+        if short / len(lens) > 0.15 and med < 6:
+            flags.append({
+                "name": f"Телеграф: обрывков в 1-3 слова {short} из {len(lens)}, медиана {med:g} слов",
+                "count": short,
+                "fix": "Склейте обрывки в связные мысли: «Снимаешь перчатку и касаешься той же клавиши. "
+                       "И 8 тут же на экране», а не «Снял перчатку. Нажал. Сработало.»",
+            })
+        elif cv < 0.2:
             flags.append({
                 "name": f"Одинаковая длина предложений (разброс {cv:.2f})",
                 "count": len(lens),
-                "fix": "Разрежьте одно предложение пополам. Другое дайте длинным. Машины пишут ровно.",
+                "fix": "Одну мысль разверните подробнее, другую скажите короче. Не рубите предложения "
+                       "на обрывки ради разброса: телеграф звучит машиннее ровного текста.",
             })
     return flags
 
@@ -249,7 +269,8 @@ def render_report(report, typography, out=sys.stderr):
     def head(title):
         print(f"\n{title}\n" + "-" * len(title), file=out)
 
-    total = sum(h["count"] for k in ("invisible", "typographic", "lexical") for h in report[k])
+    total = sum(h["count"] for k in ("invisible", "typographic", "lexical") for h in report[k]
+                if h.get("auto", True))
     head("ОТЧЁТ HUMANIZE")
     print(f"убрано машинных артефактов: {total}; структурных примет на переписывание: "
           f"{len(report['structures'])}; режим типографики: {typography}", file=out)
@@ -261,14 +282,21 @@ def render_report(report, typography, out=sys.stderr):
         head("2. ТИПОГРАФИКА")
         for h in report["typographic"]:
             print(f"  {h['count']:>3}x  {h['name']}  -> {h['to']}", file=out)
-    if report["lexical"]:
+    auto = [h for h in report["lexical"] if h.get("auto", True)]
+    maybe = [h for h in report["lexical"] if not h.get("auto", True)]
+    if auto:
         head("3. ШТАМПЫ")
-        for h in report["lexical"]:
+        for h in auto:
             print(f"  {h['count']:>3}x  {h['find']}  -> {h['replace']}   [{h['family']}]", file=out)
     if report["structures"]:
         head("4. СТРУКТУРНЫЕ ПРИМЕТЫ  (не исправлены автоматически - перепишите сами)")
         for h in report["structures"]:
-            print(f"  {h['count']:>3}x  {h['name']}\n        {h['fix']}", file=out)
+            where = ("  «" + "», «".join(h["where"]) + "»") if h.get("where") else ""
+            print(f"  {h['count']:>3}x  {h['name']}{where}\n        {h['fix']}", file=out)
+    if maybe:
+        head("5. ПРОВЕРЬ САМ  (не заменено: у слова бывает нормальное значение)")
+        for h in maybe:
+            print(f"  {h['count']:>3}x  {', '.join(h['seen'])}  -> {h['replace']}?  {h['why']}", file=out)
     if not any(report.values()):
         head("ЧИСТО")
         print("  Убирать нечего.", file=out)

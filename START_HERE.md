@@ -20,7 +20,7 @@
 
 ## Шаг 1. Установить (20-30 минут, один раз)
 
-Всё для блога - один **плагин `blog`**: 16 скиллов одной группой. Он живёт
+Всё для блога - один **плагин `blog`**: 17 скиллов одной группой. Он живёт
 отдельно от ваших скиллов для разработки: включается и выключается целиком, а
 в Claude Code работает только в папке блога и не тратит токены в рабочих
 проектах.
@@ -267,6 +267,12 @@ Claude соберёт таблицу сам, вам останется допи�
 **Результат:** снятый и выложенный рилс. Ответьте «да» - он попадёт в
 `log.md`, это понадобится для разбора через месяц.
 
+Если ролик объясняет, «почему так» (научпоп, техника, быт), а не рассказывает
+вашу историю, закадр пишет `ig-script`: «напиши озвучку на минуту, почему
+телефон не слушается в перчатке, факты ниже». Он начнёт с мифа зрителя,
+проведёт одну цепочку причин и закончит фразой, которая возвращает хук.
+Пришлите проверенные факты списком - числа вне них сканер не пропустит.
+
 ### День 5. Сторис (`ig-story`), 10 минут в день
 
 Серия из 3-7 кадров со стикером на четвёртом. Ответы на стикер «Вопрос»
@@ -510,7 +516,9 @@ python3 skills/ig-caption/caption.py caption.txt --keywords "веганские 
 python3 skills/ig-human/humanize.py draft.txt --report -o clean.txt
 python3 skills/ig-human/detect.py draft.txt clean.txt          # до/после
 python3 skills/ig-viral/swipe.py captured.tsv --out swipe.md
+python3 skills/ig-script/scan.py script.txt --facts facts.json   # форма закадра
 python3 tests/run_tests.py                                     # самопроверка
+python3 tests/test_script.py                                   # сканер закадра
 python3 ~/.ig-blog/bin/reel_edit.py doctor           # готов ли монтаж
 python3 ~/.ig-blog/bin/reel_edit.py auto ~/Blog/reels/menu --script script.txt
 python3 ~/.ig-blog/bin/reel_edit.py render ~/Blog/reels/menu --music bed.mp3
