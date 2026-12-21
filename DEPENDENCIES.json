@@ -73,6 +73,14 @@
     "install_location": "~/.ig-blog/scout-venv, рабочая копия кода ~/.ig-blog/scout, команда ~/.ig-blog/bin/ig-scout, кэш ответов ~/.ig-blog/scout-cache",
     "tests": "skills/ig-scout/tests: юнит-тесты на сохранённых ответах без сети; живые тесты только с -m live"
   },
+  "retention_runtime": {
+    "skill": "ig-retention",
+    "python": "Python 3.11 или новее в /opt/homebrew/bin/python3, без пакетов",
+    "requires": "macOS, Google Chrome для входа, Связка ключей",
+    "network": "Только https://i.instagram.com, неофициальный запрос статистики своего рила",
+    "install_location": "График и точки: ~/.ig-blog/retention",
+    "tests": "skills/ig-retention/tests: без сети и без входа, окно входа - на Chrome без интерфейса"
+  },
   "external_capabilities": [
     {
       "skills": [
